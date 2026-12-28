@@ -8,7 +8,7 @@ Browse desktop pets, memes, artwork and voice models by character. Each page lin
 
 | 角色 / Character | 别名 / Alias | 条目 / Entries |
 | --- | --- | ---: |
-| [DeepSeek 鲸鱼娘](characters/ai-gijinka/deepseek-whale/) | 蓝色大肥鱼 | 36 |
+| [DeepSeek 鲸鱼娘](characters/ai-gijinka/deepseek-whale/) | 蓝色大肥鱼 | 46 |
 | [GPT 娘](characters/ai-gijinka/gpt-chan/) | ChatGPT娘 | 10 |
 | [Gemini 娘](characters/ai-gijinka/gemini-chan/) | GEMMI-Chan | 12 |
 | [菲比](characters/acg-memes/phoebe/) | Phoebe | 9 |

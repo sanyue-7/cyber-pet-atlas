@@ -46,7 +46,7 @@
       "language": "zh",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "DSH 菲比啾比余额挂件，assets/ 含 feibe.mp3 与 feibe1~4.mp3 点击音效及 feibi.png 立绘；连点 3 次触发「菲八啾比!」对应 feiba.mp3（待人工试听后决定是否设预览）。"
+      "notes": "DSH 菲比啾比余额挂件（无 LICENSE，经字节比对与 phoebe_chubby/audio 高度重合）。assets/ 含 feibe.mp3 与 feibe1~4.mp3 点击音效及 feibi.png；连点 3 次触发「菲八啾比!」对应 feiba.mp3（待人工试听）。"
     },
     {
       "id": "phoebe-chupi-fish-audio-ja",
@@ -148,9 +148,10 @@
       "license": "CC-BY-NC-SA-4.0",
       "storage_type": "indexed",
       "language": "multi",
+      "preview_url": "characters/acg-memes/phoebe-chupi/preview/phoebe_chubby_0.mp3",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "含 18 个独立 MP3：chubby_0~2、phoeba_chubby_0~3（菲八变体，76,257B 与 feiba.mp3 同大小）、phoebe_0~2、phoebe_chubby_0~7（69,006/39,547/42,054/40,801B 与 feibe1~4 同大小）。仅索引，待人工试听。"
+      "notes": "含 18 个独立 MP3，已全部试听并存入 characters/acg-memes/phoebe-chupi/preview/：chubby_0~2（「啾比！」）、phoeba_chubby_0~3（「菲八啾比！」）、phoebe_chubby_0~7（「菲比啾比！」）、phoebe_0~2（「菲比」短音，同批 LAME 剪辑，与 chubby_0~2 配对，归入团子/梗目录）。另有 ModelScope Studio 镜像页面（不含音频）。"
     },
     {
       "id": "phoebe-chupi-myinstants-phoebe-chupi",
@@ -162,9 +163,10 @@
       "author": "Myinstants 社区",
       "license": "see-source",
       "storage_type": "indexed",
+      "preview_url": "characters/acg-memes/phoebe-chupi/preview/phoebe-chupi.mp3",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "标记 Wuthering Waves 的菲比啾比短梗音效（91,005B MP3，200/200，待人工试听确认，未设 preview_url）。"
+      "notes": "标记 Wuthering Waves 的菲比啾比短梗音效（91,005B MP3，已试听确认内容为「菲比，菲比啾比！」），已存入 characters/acg-memes/phoebe-chupi/preview/phoebe-chupi.mp3。"
     },
     {
       "id": "phoebe-chupi-myinstants-phoebechubby",
@@ -176,9 +178,10 @@
       "author": "Myinstants 社区",
       "license": "see-source",
       "storage_type": "indexed",
+      "preview_url": "characters/acg-memes/phoebe-chupi/preview/phoebe_chubby_0.mp3",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "69,006B MP3（与 phoebe_chubby_0.mp3 同大小，疑似镜像重复），仅作备选索引。"
+      "notes": "69,006B MP3，经 SHA256 比对与 phoebe_chubby_0.mp3 完全一致（BAC20E3C...1DBC75），已去重并复用 characters/acg-memes/phoebe-chupi/preview/phoebe_chubby_0.mp3 作为预览。"
     },
     {
       "id": "phoebe-chupi-fish-audio-feiba-qiubi",

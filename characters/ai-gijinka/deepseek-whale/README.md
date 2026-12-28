@@ -42,5 +42,15 @@ DeepSeek · 蓝色大肥鱼 / Whale-chan / DeepSeek-chan
 | voice-model | [Fish Audio · 大肥鱼](https://fish.audio/m/0a4c4605149e4dcebc4288fbb9101180/) | 公开托管中文音色（仅在线调用） |
 | voice-model | [Fish Audio · 大肥鱼v2](https://fish.audio/m/7e65658155f24b47a6e1b1e971866e6e/) | 公开托管中文音色 v2（仅在线调用） |
 | voice-model | [dafeiyu-live (Qwen3-TTS 预设)](https://raw.githubusercontent.com/yushui2022/dafeiyu-live/HEAD/tts/server.py) | Qwen3-TTS `lively/soft/warm` 语气提示脚本 |
+| voice-model | [FeiyuVoice-RVC](https://www.modelscope.cn/models/Esmerubphire/FeiyuVoice-RVC) | 肥鱼翻唱 RVC v2 40kHz（星落落_oi 授权） |
+| voice-model | [FeiyuVoice-CosyVoice3](https://www.modelscope.cn/models/Esmerubphire/FeiyuVoice-CosyVoice3) | CosyVoice3 双风格微调 TTS + 两条参考 WAV |
+| voice-model | [dafeiyu-rvc (48k 双模型)](https://github.com/HermitST/dafeiyu-rvc) | RVC v2 48kHz 演唱+说话双模型（CC BY-NC 4.0） |
+| voice-model | [dafeiyu-voice-model (RVC v8)](https://github.com/HeXiaoShu520/dafeiyu-voice-model) | RVC v2 40kHz 少女版 v8（按非商用对待） |
+| voice-ref | [dafeiyu-voice-model/speaking_indextts](https://github.com/HeXiaoShu520/dafeiyu-voice-model/tree/HEAD/speaking_indextts) | IndexTTS-2.5 10.7s/14.16s 干净参考母带 WAV |
+| voice-model | [rvc-for-coopanion (daifeiyu.pth)](https://www.modelscope.cn/models/wocwang/rvc-for-coopanion/resolve/master/voices/daifeiyu.pth) | 日语语料自训 RVC v2 40k（仅直链可用） |
+| voice-model | [BreezeBlue · 大肥鱼（机灵版）](https://breezeblue.ai/zh/voice-library/dafeiyu-clever-girl-voice-vu3nxkd5578wc) | 官方托管音色（`voc_u3nxkd5578wc`） |
+| voice-model | [BreezeBlue · 大肥鱼（迷糊版）](https://breezeblue.ai/zh/voice-library/dafeiyu-dreamy-girl-voice-v8yud7hz7c9q2) | 官方托管音色（`voc_8yud7hz7c9q2`） |
+| voice-model | [BreezeBlue · 大肥鱼（偶像版）](https://breezeblue.ai/zh/voice-library/da-fei-yu-idol-chinese-voice-vrn489h83rcvs) | 官方托管音色（仅在线调用） |
+| voice-model | [Fish Audio · 大肥鱼 (4414d91f)](https://fish.audio/zh-CN/m/4414d91f86844e57ba5e511ccb78fa6d/) | 公开托管中文音色（723+ 使用） |
 
 [完整元数据](assets.json) · [返回图鉴](../../../README.md)

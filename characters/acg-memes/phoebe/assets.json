@@ -25,7 +25,7 @@
       "language": "ja",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "鸣潮本体菲比日语 RVC v2（固定 revision e963beb4d997e9b0ce5794aa8a62bc66421a70f6，文件 JP/PhoebeJP_e260_s7540_RVCv2_RMVPE .zip，注意扩展名前含空格）。团子形态 PhoebeCube 已拆至 phoebe-chupi。"
+      "notes": "鸣潮本体菲比日语 RVC v2（固定 revision e963beb4d997e9b0ce5794aa8a62bc66421a70f6，文件 JP/PhoebeJP_e260_s7540_RVCv2_RMVPE%20.zip，扩展名前含空格须 URL 编码为 %20）。团子形态 PhoebeCube 已拆至 phoebe-chupi。"
     },
     {
       "id": "phoebe-spinningmelon-lingering-voices-tts",

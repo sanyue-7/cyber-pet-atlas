@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:53:05.066488+00:00",
+  "generated_at": "2026-12-28T10:23:42.727302+00:00",
   "characters": [
     {
       "character": "Doro",
@@ -122,7 +122,7 @@
       ],
       "group": "ai-gijinka",
       "slug": "deepseek-whale",
-      "count": 36
+      "count": 46
     },
     {
       "character": "Gemini 娘",
@@ -343,7 +343,7 @@
       "language": "ja",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "鸣潮本体菲比日语 RVC v2（固定 revision e963beb4d997e9b0ce5794aa8a62bc66421a70f6，文件 JP/PhoebeJP_e260_s7540_RVCv2_RMVPE .zip，注意扩展名前含空格）。团子形态 PhoebeCube 已拆至 phoebe-chupi。",
+      "notes": "鸣潮本体菲比日语 RVC v2（固定 revision e963beb4d997e9b0ce5794aa8a62bc66421a70f6，文件 JP/PhoebeJP_e260_s7540_RVCv2_RMVPE%20.zip，扩展名前含空格须 URL 编码为 %20）。团子形态 PhoebeCube 已拆至 phoebe-chupi。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -636,7 +636,7 @@
       "language": "zh",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "DSH 菲比啾比余额挂件，assets/ 含 feibe.mp3 与 feibe1~4.mp3 点击音效及 feibi.png 立绘；连点 3 次触发「菲八啾比!」对应 feiba.mp3（待人工试听后决定是否设预览）。",
+      "notes": "DSH 菲比啾比余额挂件（无 LICENSE，经字节比对与 phoebe_chubby/audio 高度重合）。assets/ 含 feibe.mp3 与 feibe1~4.mp3 点击音效及 feibi.png；连点 3 次触发「菲八啾比!」对应 feiba.mp3（待人工试听）。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -871,11 +871,12 @@
       "license": "CC-BY-NC-SA-4.0",
       "storage_type": "indexed",
       "language": "multi",
+      "preview_url": "characters/acg-memes/phoebe-chupi/preview/phoebe_chubby_0.mp3",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "含 18 个独立 MP3：chubby_0~2、phoeba_chubby_0~3（菲八变体，76,257B 与 feiba.mp3 同大小）、phoebe_0~2、phoebe_chubby_0~7（69,006/39,547/42,054/40,801B 与 feibe1~4 同大小）。仅索引，待人工试听。",
-      "media_kind": "none",
-      "media_src": ""
+      "notes": "含 18 个独立 MP3，已全部试听并存入 characters/acg-memes/phoebe-chupi/preview/：chubby_0~2（「啾比！」）、phoeba_chubby_0~3（「菲八啾比！」）、phoebe_chubby_0~7（「菲比啾比！」）、phoebe_0~2（「菲比」短音，同批 LAME 剪辑，与 chubby_0~2 配对，归入团子/梗目录）。另有 ModelScope Studio 镜像页面（不含音频）。",
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_chubby_0.mp3"
     },
     {
       "group": "acg-memes",
@@ -904,11 +905,12 @@
       "author": "Myinstants 社区",
       "license": "see-source",
       "storage_type": "indexed",
+      "preview_url": "characters/acg-memes/phoebe-chupi/preview/phoebe-chupi.mp3",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "标记 Wuthering Waves 的菲比啾比短梗音效（91,005B MP3，200/200，待人工试听确认，未设 preview_url）。",
-      "media_kind": "none",
-      "media_src": ""
+      "notes": "标记 Wuthering Waves 的菲比啾比短梗音效（91,005B MP3，已试听确认内容为「菲比，菲比啾比！」），已存入 characters/acg-memes/phoebe-chupi/preview/phoebe-chupi.mp3。",
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe-chupi.mp3"
     },
     {
       "group": "acg-memes",
@@ -937,11 +939,12 @@
       "author": "Myinstants 社区",
       "license": "see-source",
       "storage_type": "indexed",
+      "preview_url": "characters/acg-memes/phoebe-chupi/preview/phoebe_chubby_0.mp3",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "69,006B MP3（与 phoebe_chubby_0.mp3 同大小，疑似镜像重复），仅作备选索引。",
-      "media_kind": "none",
-      "media_src": ""
+      "notes": "69,006B MP3，经 SHA256 比对与 phoebe_chubby_0.mp3 完全一致（BAC20E3C...1DBC75），已去重并复用 characters/acg-memes/phoebe-chupi/preview/phoebe_chubby_0.mp3 作为预览。",
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_chubby_0.mp3"
     },
     {
       "group": "acg-memes",
@@ -2728,7 +2731,7 @@
       "language": "zh",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "大肥鱼 RVC v2 40k f0 音色转换权重（revision ee6b15f729），含 dafeiyu.pth 与 added_IVF1314_Flat_nprobe_1_dafeiyu_v2.index（227 段中文合成女声训练）。注意许可冲突：模型卡元数据标 MIT，正文与演示页限个人非商业使用，按非商业对待。",
+      "notes": "大肥鱼 RVC v2 40k f0 音色转换权重（revision ee6b15f729，社区又称「星落落大肥鱼」），含 dafeiyu.pth 与 added_IVF1314_Flat_nprobe_1_dafeiyu_v2.index（227 段中文合成女声训练）。注意许可冲突：模型卡元数据标 MIT，正文与演示页限个人非商业使用，按非商业对待。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -2903,6 +2906,296 @@
       "nsfw": false,
       "verified_at": "2026-12-28",
       "notes": "Apple Silicon MLX 版 Qwen3-TTS 1.7B CustomVoice 服务端脚本，内置鲸鱼娘三套 instruct 语气提示（lively/soft/warm）。无独立角色权重，代码 MIT，底模许可另计。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-esmerubphire-feiyuvoice-rvc",
+      "title": "FeiyuVoice-RVC",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://www.modelscope.cn/models/Esmerubphire/FeiyuVoice-RVC",
+      "author": "Esmerubphire",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh/en",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "肥鱼翻唱声库 RVC v2 40kHz F0（HiFi-GAN + ContentVec 768 + RMVPE），含 v1（55.2MB .pth + 32MB .index）及 HF 镜像 v2。素材授权自 B站 UP「星落落_oi」（BV1cbH56KER3），无 blanket 开源或商用许可。HF 镜像：https://huggingface.co/Esmerubphire/FeiyuVoice-RVC；配套插件：Esmerubphire/astrbot_plugin_feiyu_voice。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-esmerubphire-feiyuvoice-cosyvoice3",
+      "title": "FeiyuVoice-CosyVoice3",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pt/wav",
+      "source_url": "https://www.modelscope.cn/models/Esmerubphire/FeiyuVoice-CosyVoice3",
+      "author": "Esmerubphire",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh/en",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "CosyVoice3 微调双风格角色 TTS（底模 Fun-CosyVoice3-0.5B-2512，feiyu_cute_F6_0040.pt 约 2.02GB），另附两条干净零样本参考 WAV（cute_N01.wav / gentle_N10.wav）。素材获「星落落_oi」授权非商用，HF 镜像：https://huggingface.co/Esmerubphire/FeiyuVoice-CosyVoice3。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-hermitst-dafeiyu-rvc-48k",
+      "title": "dafeiyu-rvc (48k 演唱+说话双模型)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://github.com/HermitST/dafeiyu-rvc",
+      "author": "HermitST / YinZilu",
+      "license": "CC-BY-NC-4.0",
+      "storage_type": "release",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Release v1.0.0 含 RVC v2 48kHz 单说话人双模型：dafeiyu-rvc-singing-v1.zip（300e/6000s，155MB）与 dafeiyu-rvc-speech-v1.zip（200e/5200s，197MB），附 SHA256SUMS 与校验脚本。非 DeepSeek 官方，与 40k 版规格不同。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-hexiaoshu-dafeiyu-rvc-v8",
+      "title": "dafeiyu-voice-model (RVC v2 少女版 v8)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://github.com/HeXiaoShu520/dafeiyu-voice-model",
+      "author": "HeXiaoShu520",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "RVC v2 40kHz 少女版 v8（50e/2050s，55MB .pth + 69.5MB .index），附 5 条 demo。素材征得 B站 UP「这个刀子真甜」同意。注意许可口径冲突：LICENSE 标 MIT，README 禁止未授权商用，按非商用对待。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-hexiaoshu-indextts-refs",
+      "title": "dafeiyu-voice-model (IndexTTS-2.5 参考母带)",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "wav",
+      "source_url": "https://github.com/HeXiaoShu520/dafeiyu-voice-model/tree/HEAD/speaking_indextts",
+      "author": "HeXiaoShu520",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "IndexTTS-2.5 双参考干净母带 WAV：dafeiyu_ref_merged.wav（10.7s 主音色）与 dafeiyu_emo_lively.wav（14.16s 语气驱动），建议 Emotion Alpha 0.65。许可口径冲突，按非商用对待，待试听后决定是否设预览。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-wocwang-coopanion-rvc-ja",
+      "title": "rvc-for-coopanion (daifeiyu.pth 日语语料)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://www.modelscope.cn/models/wocwang/rvc-for-coopanion/resolve/master/voices/daifeiyu.pth",
+      "author": "wocwang",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "RVC v2 40k（55.2MB .pth + 266.8MB .index，ModelScope 仅文件级 resolve 直链可用）。606 条日语干音/29.46m 训练，中文输入带日语口音。音源来自星落落_oi BV1cbH56KER3，仅限非商用。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-breezeblue-clever",
+      "title": "BreezeBlue · 大肥鱼（机灵版）",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://breezeblue.ai/zh/voice-library/dafeiyu-clever-girl-voice-vu3nxkd5578wc",
+      "author": "BreezeBlue",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "BreezeBlue 云端托管音色（无下载权重，公开 Voice ID: voc_u3nxkd5578wc）。清亮甜软、反应轻快。配套 QQ 接入指南见 https://breezeblue.ai/zh/blog/give-dafeiyu-a-voice-in-qq。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-breezeblue-dreamy",
+      "title": "BreezeBlue · 大肥鱼（迷糊版）",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://breezeblue.ai/zh/voice-library/dafeiyu-dreamy-girl-voice-v8yud7hz7c9q2",
+      "author": "BreezeBlue",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "BreezeBlue 云端托管音色（无下载权重，公开 Voice ID: voc_8yud7hz7c9q2）。清亮柔软、略带奶气。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-breezeblue-idol",
+      "title": "BreezeBlue · 大肥鱼（偶像版）",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://breezeblue.ai/zh/voice-library/da-fei-yu-idol-chinese-voice-vrn489h83rcvs",
+      "author": "BreezeBlue",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "BreezeBlue 云端托管音色（无下载权重；Voice ID 未在公开页面明示，需登录后确认）。明亮轻盈、带少许气息与旋律感。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-fish-audio-dafeiyu-4414",
+      "title": "Fish Audio · 大肥鱼 (4414d91f)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://fish.audio/zh-CN/m/4414d91f86844e57ba5e511ccb78fa6d/",
+      "author": "Fish Audio 社区",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Fish Audio 公开托管音色（723+ 创作者使用，与已有两条 model id 不同，仅在线服务调用）。样音文案：「我是小鲸鱼，不是大肥鱼！」。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -3527,11 +3820,556 @@
       "verified_at": "2026-12-28"
     }
   ],
-  "local_media": [],
+  "local_media": [
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "フィービー"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "title": "phoebe-ohayou.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 37896,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe/phoebe-ohayou.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "chubby_0.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 25754,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/chubby_0.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "chubby_1.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 25754,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/chubby_1.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "chubby_2.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 32023,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/chubby_2.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoeba_chubby_0.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 66018,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoeba_chubby_0.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoeba_chubby_1.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 76257,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoeba_chubby_1.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoeba_chubby_2.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 51718,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoeba_chubby_2.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoeba_chubby_3.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 24500,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoeba_chubby_3.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe-chupi.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 91005,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe-chupi.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe-meme-song-played-on-melodica-instrument.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 233350,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe-meme-song-played-on-melodica-instrument.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 257632,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe_0.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 11334,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_0.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe_1.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 25754,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_1.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe_2.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 26381,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_2.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe_chubby_0.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 69006,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_chubby_0.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe_chubby_1.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 39547,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_chubby_1.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe_chubby_2.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 42054,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_chubby_2.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe_chubby_3.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 40801,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_chubby_3.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe_chubby_4.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 33904,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_chubby_4.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe_chubby_5.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 44562,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_chubby_5.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe_chubby_6.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 15096,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_chubby_6.mp3"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe-chupi",
+      "character": "菲比啾比 / 菲八",
+      "aliases": [
+        "Phoebe Chupi",
+        "Phoebe Chubby",
+        "PhoebeCube",
+        "菲比啾比",
+        "菲八",
+        "菲八啾比",
+        "团子菲比"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe-chupi",
+        "feiba"
+      ],
+      "title": "phoebe_chubby_7.mp3",
+      "format": "mp3",
+      "storage_type": "local",
+      "size": 46084,
+      "media_kind": "audio",
+      "media_src": "media/acg-memes/phoebe-chupi/phoebe_chubby_7.mp3"
+    }
+  ],
   "stats": {
     "characters": 9,
-    "assets": 115,
+    "assets": 125,
     "toolchains": 2,
-    "local_media": 0
+    "local_media": 22
   }
 }

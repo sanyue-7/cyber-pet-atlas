@@ -16,4 +16,10 @@
 | theme-persona | [鸣潮 2.1 版本菲比角色介绍](https://mc.kurogames.com/main/news/detail/2160) | 库洛官方人设与性格依据 |
 | 2d | [鸣潮 BWIKI · 共鸣者/菲比](https://wiki.biligame.com/wutheringwaves/%E5%85%B1%E9%B8%A3%E8%80%85/%E8%8F%B2%E6%AF%94) | 官方立绘与视觉设定参考 |
 
+## 本地预览音频 (`preview/`)
+
+| 文件 | 大小 | 听感说明 |
+| --- | ---: | --- |
+| [phoebe-ohayou.mp3](preview/phoebe-ohayou.mp3) | 37,896 B | 日语「おはよう！」早安语音 |
+
 [完整元数据](assets.json) · [团子形态：菲比啾比 / 菲八](../phoebe-chupi/) · [返回图鉴](../../../README.md)

@@ -23,4 +23,12 @@
 | voice-sfx | [Synthetic-Big-Phoebe](https://github.com/Constantine0803/Synthetic-Big-Phoebe) | 合成大菲比小游戏 11 条语音/音效 |
 | meme-image | [astrbot-Phoebe-meme-pack](https://github.com/shirachino/astrbot-Phoebe-meme-pack) | AstrBot 菲比表情包插件 |
 
+## 本地预览音频 (`preview/`，21 个去重文件)
+
+- **啾比短音（3）**：`chubby_0.mp3` ~ `chubby_2.mp3`（「啾比！」）
+- **菲八啾比（4）**：`phoeba_chubby_0.mp3` ~ `phoeba_chubby_3.mp3`（「菲八啾比！」）
+- **菲比啾比（8）**：`phoebe_chubby_0.mp3` ~ `phoebe_chubby_7.mp3`（「菲比啾比！」；其中 `phoebechubby.mp3` 与 `phoebe_chubby_0.mp3` SHA256 完全相同，已去重）
+- **菲比短音（3）**：`phoebe_0.mp3` ~ `phoebe_2.mp3`（「菲比」短音，与 `chubby_0~2` 同批剪辑配对）
+- **短梗与模因旋律（3）**：`phoebe-chupi.mp3`（「菲比，菲比啾比！」）、`phoebe.mp3`（口风琴 meme 旋律版 1）、`phoebe-meme-song-played-on-melodica-instrument.mp3`（口风琴 meme 旋律版 2）
+
 [完整元数据](assets.json) · [本体目录：菲比](../phoebe/) · [返回图鉴](../../../README.md)
