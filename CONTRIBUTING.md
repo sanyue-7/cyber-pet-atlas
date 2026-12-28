@@ -7,6 +7,8 @@
 5. popularity_tag 是编辑标签。初始条目统一用 classic 作为基础收录标记，不代表热度统计。使用 hot 或 rising 时在 notes 说明依据。language 可注明语种。
 6. storage_type 依实际位置填 indexed（仅链接）、hf（Hub 托管）、release（发布附件）或 local（仓库小文件，notes 标明路径）。大文件用 Hub、Releases 或 DVC。不要提交私密地址、令牌或未经授权的录音。
 
+可选字段 `preview_url` 填获准使用的 HTTP(S) 媒体直链或仓库相对路径（如 `characters/<group>/<slug>/preview/clip.mp3`）。使用带媒体扩展名的地址，禁止路径跳转。运行 `python scripts/build_site.py` 同步目录。
+
 ## 本地检查
 
 在仓库根目录使用 Python 3.8+，无需安装依赖。

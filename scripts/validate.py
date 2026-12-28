@@ -9,6 +9,13 @@ ROOT = Path(__file__).resolve().parents[1]
 TYPES = {"array": list, "object": dict, "string": str, "boolean": bool}
 
 
+def preview_path(value):
+    path = ROOT / value
+    if ".." in Path(value).parts or ROOT not in path.resolve().parents:
+        raise ValueError("preview_url outside repository")
+    return path
+
+
 def check(value, rule, path):
     if not isinstance(value, TYPES[rule["type"]]):
         raise ValueError("{} expected {}".format(path, rule["type"]))
@@ -21,6 +28,8 @@ def check(value, rule, path):
             if key not in fields and not rule["additionalProperties"]:
                 raise ValueError("{} unknown field {}".format(path, key))
             check(item, fields[key], path + "." + key)
+            if key == "preview_url" and item.startswith("characters/"):
+                preview_path(item)
     elif isinstance(value, list):
         for index, item in enumerate(value):
             check(item, rule["items"], "{}[{}]".format(path, index))
