@@ -3,61 +3,18 @@
   "character": "菲比",
   "aliases": [
     "Phoebe",
-    "菲比啾比",
-    "菲八"
+    "フィービー"
   ],
   "origin": "鸣潮 / Wuthering Waves",
-  "summary": "收录桌宠、表情与语音模型。「菲八」仅作为社区检索别名，本站严格限于 SFW 内容。",
+  "summary": "隐海修会教士（官方正剧形态）。仅收录本体声线、正剧人设与官方立绘；团子/模因形态另见「菲比啾比 / 菲八」。",
   "tags": [
     "acg-memes",
     "phoebe"
   ],
   "assets": [
     {
-      "id": "phoebe-sherlidian01-web-phoebe-codex-pet",
-      "title": "phoebe-codex-pet",
-      "category": "desktop-pet",
-      "popularity_tag": "classic",
-      "format": "repo",
-      "source_url": "https://github.com/sherlidian01-web/phoebe-codex-pet",
-      "author": "sherlidian01-web",
-      "license": "see-source",
-      "storage_type": "indexed",
-      "nsfw": false,
-      "verified_at": "2026-12-28",
-      "notes": "菲比啾比桌宠"
-    },
-    {
-      "id": "phoebe-genius-society-phoebe-chubby",
-      "title": "phoebe_chubby",
-      "category": "repo",
-      "popularity_tag": "classic",
-      "format": "html",
-      "source_url": "https://github.com/Genius-Society/phoebe_chubby",
-      "author": "Genius-Society",
-      "license": "see-source",
-      "storage_type": "indexed",
-      "nsfw": false,
-      "verified_at": "2026-12-28",
-      "notes": "菲比 Chubby 同人梗网页"
-    },
-    {
-      "id": "phoebe-shirachino-astrbot-phoebe-meme-pack",
-      "title": "astrbot-Phoebe-meme-pack",
-      "category": "meme-image",
-      "popularity_tag": "classic",
-      "format": "repo",
-      "source_url": "https://github.com/shirachino/astrbot-Phoebe-meme-pack",
-      "author": "shirachino",
-      "license": "see-source",
-      "storage_type": "indexed",
-      "nsfw": false,
-      "verified_at": "2026-12-28",
-      "notes": "AstrBot 菲比表情包插件"
-    },
-    {
       "id": "phoebe-pgr-rvc-wuthering-waves-rvc-v2",
-      "title": "Wuthering_Waves_RVC_v2",
+      "title": "Wuthering_Waves_RVC_v2 (PhoebeJP)",
       "category": "voice-model",
       "popularity_tag": "classic",
       "format": "zip",
@@ -68,7 +25,7 @@
       "language": "ja",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "鸣潮 RVC v2 合集，固定 revision e963beb4d997e9b0ce5794aa8a62bc66421a70f6。JP 目录含 PhoebeJP_e260_s7540_RVCv2_RMVPE .zip（扩展名前含空格）与 PhoebeCube_e490_s1470_RVCv2_RMVPE.zip。模型卡标注 openrail，不代表原始游戏配音与声优音色已获授权。"
+      "notes": "鸣潮本体菲比日语 RVC v2（固定 revision e963beb4d997e9b0ce5794aa8a62bc66421a70f6，文件 JP/PhoebeJP_e260_s7540_RVCv2_RMVPE .zip，注意扩展名前含空格）。团子形态 PhoebeCube 已拆至 phoebe-chupi。"
     },
     {
       "id": "phoebe-spinningmelon-lingering-voices-tts",
@@ -98,22 +55,22 @@
       "language": "zh",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "菲比中文参考干声（WAV），clips.json 文本：「狂欢节当日，城中会搭建自由舞台，只要戴上面具，人人皆可参与演出。」SHA256: a46805743b6186b6326c8eb9ec42c126b028695a8d0f33ab9ad9dda62f5417ae。来源为作者游戏安装提取，未附再分发授权，仅索引外部链接。"
+      "notes": "菲比本体中文参考干声（WAV），clips.json 文本：「狂欢节当日，城中会搭建自由舞台，只要戴上面具，人人皆可参与演出。」SHA256: a46805743b6186b6326c8eb9ec42c126b028695a8d0f33ab9ad9dda62f5417ae。来源为作者游戏安装提取，未附再分发授权，仅索引外部链接。"
     },
     {
-      "id": "phoebe-gdut4140-chubi-balance-sfx",
-      "title": "Phoebe-Chubi-DeepSeek-Balance",
-      "category": "voice-sfx",
+      "id": "phoebe-igidn-wuwa-voice-en",
+      "title": "wuwa-voice-EN (Phoebe)",
+      "category": "voice-ref",
       "popularity_tag": "classic",
-      "format": "mp3",
-      "source_url": "https://github.com/gdut4140/Phoebe-Chubi-DeepSeek-Balance",
-      "author": "gdut4140",
+      "format": "parquet",
+      "source_url": "https://huggingface.co/datasets/igidn/wuwa-voice-EN",
+      "author": "igidn",
       "license": "see-source",
-      "storage_type": "indexed",
-      "language": "zh",
+      "storage_type": "hf",
+      "language": "en",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "DSH 菲比啾比余额挂件，assets/ 含 feibe.mp3 与 feibe1~4.mp3 普通点击音效及 feibi.png 立绘；另有连点特殊音效 feiba.mp3（未试听前暂不开放预览）。仓库附 phoebe-widget-prompt.md。"
+      "notes": "英文原声 Parquet 数据集（revision 02ebf3b1329c5fb7c45fbefa041f5e4dc7672c37）。已核实 row_idx=4 为 speaker=Phoebe（speaker_id=1475，en_vo_ActivityRoleTrial_21_1.wav）。原游戏录音版权归库洛游戏，仅索引来源页。"
     },
     {
       "id": "phoebe-ai-hobbyist-wuthering-waves-datasets",
@@ -190,81 +147,6 @@
       "nsfw": false,
       "verified_at": "2026-12-28",
       "notes": "鸣潮 BWIKI 菲比词条页，含官方立绘与形象参考，原画版权归库洛游戏。"
-    },
-    {
-      "id": "phoebe-igidn-wuwa-voice-en",
-      "title": "wuwa-voice-EN (Phoebe)",
-      "category": "voice-ref",
-      "popularity_tag": "classic",
-      "format": "parquet",
-      "source_url": "https://huggingface.co/datasets/igidn/wuwa-voice-EN",
-      "author": "igidn",
-      "license": "see-source",
-      "storage_type": "hf",
-      "language": "en",
-      "nsfw": false,
-      "verified_at": "2026-12-28",
-      "notes": "英文原声 Parquet 数据集（revision 02ebf3b1329c5fb7c45fbefa041f5e4dc7672c37）。已核实 row_idx=4 为 speaker=Phoebe（speaker_id=1475，en_vo_ActivityRoleTrial_21_1.wav）。原游戏录音版权归库洛游戏，仅索引来源页。"
-    },
-    {
-      "id": "phoebe-fish-audio-ja",
-      "title": "Fish Audio · 菲比啾比 (日语)",
-      "category": "voice-model",
-      "popularity_tag": "classic",
-      "format": "html",
-      "source_url": "https://fish.audio/m/7e52b4dcc011429791b9eef0faf520a1/",
-      "author": "Fish Audio 社区",
-      "license": "see-source",
-      "storage_type": "indexed",
-      "language": "ja",
-      "nsfw": false,
-      "verified_at": "2026-12-28",
-      "notes": "Fish Audio 社区托管音色（仅在线服务调用，无权重下载权）。公开样音文本「ベイビ～チューべ！ベイビ～チューべ！」，非官方合成示例，待人工试听确认音色一致性。"
-    },
-    {
-      "id": "phoebe-fish-audio-zh",
-      "title": "Fish Audio · 菲比啾比 (中文)",
-      "category": "voice-model",
-      "popularity_tag": "classic",
-      "format": "html",
-      "source_url": "https://fish.audio/m/e1ae69fdddca49349d5b686e2ef7f5c7/",
-      "author": "Fish Audio 社区",
-      "license": "see-source",
-      "storage_type": "indexed",
-      "language": "zh",
-      "nsfw": false,
-      "verified_at": "2026-12-28",
-      "notes": "Fish Audio 社区托管音色（仅在线服务调用，无权重下载权）。公开样音开头「菲比啾比，快跑！」，非官方合成示例。"
-    },
-    {
-      "id": "phoebe-fish-audio-en",
-      "title": "Fish Audio · 菲比啾比 (英文)",
-      "category": "voice-model",
-      "popularity_tag": "classic",
-      "format": "html",
-      "source_url": "https://fish.audio/m/3420ff42a8934c1a95c66a2d8321ff09/",
-      "author": "Fish Audio 社区",
-      "license": "see-source",
-      "storage_type": "indexed",
-      "language": "en",
-      "nsfw": false,
-      "verified_at": "2026-12-28",
-      "notes": "Fish Audio 社区托管音色（仅在线服务调用，无权重下载权）。公开样音含「Fipie, fipie, chupie」，非官方合成示例。"
-    },
-    {
-      "id": "phoebe-fish-audio-multi",
-      "title": "Fish Audio · 菲比啾比 (多语言)",
-      "category": "voice-model",
-      "popularity_tag": "classic",
-      "format": "html",
-      "source_url": "https://fish.audio/m/7ce52d332de84d17a80f8a46e7063107/",
-      "author": "Fish Audio 社区",
-      "license": "see-source",
-      "storage_type": "indexed",
-      "language": "multi",
-      "nsfw": false,
-      "verified_at": "2026-12-28",
-      "notes": "Fish Audio 社区托管音色（ja/en/zh，仅在线服务调用，无权重下载权）。公开样音开头「Baby Chubby! Baby Chubby!」，非官方合成示例。"
     }
   ]
 }
