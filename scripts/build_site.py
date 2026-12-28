@@ -1,4 +1,4 @@
-"""Generate the offline catalog and Pages media tree."""
+"""Generate the static catalog JSON and Vite public media tree."""
 from datetime import datetime, timezone
 import json
 from pathlib import Path
@@ -8,7 +8,8 @@ from urllib.parse import quote, urlsplit
 from validate import ROOT, preview_path, read
 
 SITE = ROOT / "site"
-MEDIA = SITE / "media"
+PUBLIC = SITE / "public"
+MEDIA = PUBLIC / "media"
 KINDS = {
     "audio": {".mp3", ".wav", ".ogg", ".m4a", ".flac", ".opus"},
     "video": {".mp4", ".webm", ".mov"},
@@ -33,7 +34,7 @@ def publish(value):
         target.parent.mkdir(parents=True, exist_ok=True)
         if not target.exists():
             shutil.copyfile(path, target)
-        value = quote(target.relative_to(SITE).as_posix())
+        value = quote(target.relative_to(PUBLIC).as_posix())
     media_kind = kind(Path(urlsplit(value).path))
     return dict(media_kind=media_kind, media_src=value if media_kind != "none" else "")
 
@@ -41,7 +42,7 @@ def publish(value):
 def main():
     if MEDIA.exists():
         shutil.rmtree(MEDIA)
-    SITE.mkdir(exist_ok=True)
+    PUBLIC.mkdir(parents=True, exist_ok=True)
     characters, assets, local = [], [], []
     for path in sorted(ROOT.glob("characters/*/*/assets.json")):
         data = read(path)
@@ -69,11 +70,9 @@ def main():
                    characters=characters, assets=assets, toolchains=tools,
                    local_media=local, stats=stats)
     payload = json.dumps(catalog, ensure_ascii=False, indent=2)
-    (SITE / "catalog.json").write_text(payload + "\n", encoding="utf-8")
-    (SITE / "catalog-data.js").write_text(
-        "window.CPA_CATALOG = " + payload + ";\n", encoding="utf-8")
+    (PUBLIC / "catalog.json").write_text(payload + "\n", encoding="utf-8")
     print("Built: {characters} characters, {assets} assets, {toolchains} toolchains, "
-          "{local_media} preview files".format(**stats))
+          "{local_media} preview files -> site/public/".format(**stats))
 
 
 if __name__ == "__main__":

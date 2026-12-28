@@ -19,10 +19,20 @@ Browse desktop pets, memes, artwork and voice models by character. Each page lin
 
 ## [网页预览 / Web Preview](https://sanyue-7.github.io/cyber-pet-atlas/)
 
-在线访问：**[https://sanyue-7.github.io/cyber-pet-atlas/](https://sanyue-7.github.io/cyber-pet-atlas/)**（支持别名搜索、明暗切换、本地音频/视频/图片拖入试听）。
+在线访问：**[https://sanyue-7.github.io/cyber-pet-atlas/](https://sanyue-7.github.io/cyber-pet-atlas/)**（支持 `⌘K` 别名秒搜、亮/暗主题、本地音视频拖入与 `wavesurfer.js` 波形试听）。
 
-本地运行：`python scripts/build_site.py`，打开 `site/index.html`，或运行 `python -m http.server 8000 -d site` 后访问 [localhost:8000](http://localhost:8000/)。  
-将获准公开的音频、视频或图片放入 `characters/<group>/<slug>/preview/` 后重新构建即可预览。拖入网页的文件只在本机打开。
+前端位于 [`site/`](site/)，基于 `React 19 + Vite 6 + Tailwind CSS v4 + Radix UI + motion + cmdk + vaul + sonner + wavesurfer.js` 构建。
+
+本地开发与构建：
+
+```bash
+python scripts/validate.py
+python scripts/build_site.py
+cd site && npm install && npm run dev
+```
+
+生产构建输出到 `site/dist/`（`npm run build`），GitHub Actions 会自动执行校验、生成索引并部署至 GitHub Pages。  
+将获准公开的音频、视频或图片放入 `characters/<group>/<slug>/preview/` 后重新运行 `python scripts/build_site.py` 即可在网页中预览；拖入网页的本地文件只在当前浏览器打开，不会上传。
 
 ## 存储与工具 / Storage and tools
 

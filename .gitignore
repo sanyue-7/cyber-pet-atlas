@@ -15,4 +15,9 @@ Thumbs.db
 *.flac
 *.zip
 *.7z
+
+# Frontend dependencies and build artifacts
+site/node_modules/
+site/dist/
 site/media/
+site/public/media/

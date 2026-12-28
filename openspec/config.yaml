@@ -1,0 +1,21 @@
+schema: spec-driven
+
+context: |
+  Language: zh-CN
+  All artifacts must be written in zh-CN.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+  Project: cyber-pet-atlas (赛博萌宠图鉴), GitHub Pages: https://sanyue-7.github.io/cyber-pet-atlas/
+  Constraints:
+  - 仅限 SFW 内容；所有 assets.json 必须保持 nsfw: false 且通过 scripts/validate.py。
+  - 单一数据源：继续复用 characters/*/*/assets.json、characters/*/*/preview/、voices/toolchains.json、schema/asset.schema.json，不维护第二份资源索引。
+  - 脚本兼容性：scripts/*.py 必须保持 Python 3.8.10 标准库兼容，不引入第三方 Python 依赖。
+  - 前端技术栈：site/ 使用 React 19 + Vite 6 + TypeScript + Tailwind CSS v4 + Radix UI 无障碍原语（自定义 Apple HIG 毛玻璃浮岛视觉令牌，不采用 shadcn 默认中后台灰框皮肤）+ motion + cmdk + vaul + lucide-react + sonner + wavesurfer.js。
+  - 前端设计与实现由 Gemini Helium 直接负责，不默认委派给外部模型。
+  - 保留未跟踪的 assets/icon.svg（T3 Code 项目图标），不得删除。
+skillsScope: project
+
+rules:
+  proposal:
+    - 明确列出 Affected files 与 Out of scope
+  tasks:
+    - 任务需拆分为可独立验证的小步骤，并包含 validate.py / build_site.py / tsc / vite build 验证项
