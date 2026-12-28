@@ -18,5 +18,21 @@ DeepSeek · 蓝色大肥鱼 / Whale-chan / DeepSeek-chan
 | 2d | [deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl) | 鲸鱼娘素材站，链接需用 check_links.py 确认 |
 | 2d | [ai-gijinka-art-world](https://github.com/Tests4gptplay/ai-gijinka-art-world) | AI 拟人世界观与视觉参考 |
 | 2d | [ai-girls](https://github.com/shuaizenge/ai-girls) | AI 少女素材合集 |
+| voice-ref | [da-fei-yu-girl-voice-zh](https://modelscope.cn/datasets/YinZilu/da-fei-yu-girl-voice-zh) | 自调少女音色中文语音与演唱干声数据集（ModelScope） |
+| voice-model | [whale-voice](https://github.com/2177302423qqcom-byte/whale-voice) | 3 套 RVC v2 权重、.index 与 IndexTTS2 翻唱管线 |
+| voice-sfx | [dsh-pet-voice-fishy](https://github.com/bbfang2025-cyber/dsh-pet-voice-fishy) | 414 条 Opus 原声台词池与离线 VITS 音色包 Release |
+| voice-model | [DeepFish-voice](https://github.com/ICEAXEMAN/DeepFish-voice) | 529 条预录日语台词与本机 GPT-SoVITS 实时合成 |
+| voice-model | [dsh-singinglab](https://github.com/luckui/dsh-singinglab) | DSH 学歌/唱歌实验室（Applio/RVC 管线） |
+| theme-persona | [dafeiyu-character-cards](https://github.com/kibsmdadah-lgtm/dafeiyu-character-cards) | 12 张中文角色卡、72 组对话示例与 80 项人格标注 |
+| theme-persona | [dsh-whale-persona](https://github.com/linsport/dsh-whale-persona) | 零依赖纯文本双模式人设提示词 |
+| repo | [awesome-whale-girl](https://github.com/wytyKen/awesome-whale-girl) | 鲸鱼娘生态资源精选总库（CC0） |
+| 2d | [ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) | 横版完整设定图（三视图/表情/服装/道具） |
+| 2d | [deepseek-dafeiyu-assets](https://github.com/xiaoweigen/deepseek-dafeiyu-assets) | 基础六视图与古风/武器设定图 |
+| 2d | [blue-fish-archive](https://github.com/EDMOK/blue-fish-archive) | 蓝色大肥鱼档案馆（290 张原图与 64 张立绘） |
+| 3d-mmd-vrm | [deepseek-chan-vrm](https://github.com/tegnike/deepseek-chan-vrm) | DeepSeek-chan VRM 1.0 三维模型（CC BY-NC-SA 4.0） |
+| voice-ref | [deepseek-chan-vrm/voice](https://github.com/tegnike/deepseek-chan-vrm/tree/main/voice) | Qwen3-TTS 纯合成参考音与中/日示例（CC BY-NC-SA 4.0） |
+| 2.5d-live2d | [deepseek-niang-live2d](https://github.com/jingshendegege/deepseek-niang-live2d) | 同人 Live2D 皮套与本地面捕网页 |
+| 3d-mmd-vrm | [Deepseek-Dafeiyu-Chibi-3D-Model](https://github.com/PekolandBBQ/Deepseek-Dafeiyu-Chibi-3D-Model) | Q 版 3D 模型、8 套穿搭与 GLB |
+| 2.5d-live2d | [dsh-whale-girl-live2d](https://github.com/Andersen216/dsh-whale-girl-live2d) | DSH Web 界面 Live2D 鲸鱼娘桌宠 |
 
 [完整元数据](assets.json) · [返回图鉴](../../../README.md)

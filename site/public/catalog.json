@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:23:38.745769+00:00",
+  "generated_at": "2026-12-28T04:44:15.025070+00:00",
   "characters": [
     {
       "character": "Doro",
@@ -32,7 +32,7 @@
       ],
       "group": "acg-memes",
       "slug": "phoebe",
-      "count": 4
+      "count": 12
     },
     {
       "character": "弗洛洛 / 糯糯",
@@ -101,7 +101,7 @@
       ],
       "group": "ai-gijinka",
       "slug": "deepseek-whale",
-      "count": 12
+      "count": 28
     },
     {
       "character": "Gemini 娘",
@@ -345,14 +345,248 @@
       "title": "Wuthering_Waves_RVC_v2",
       "category": "voice-model",
       "popularity_tag": "classic",
-      "format": "pth/index",
-      "source_url": "https://huggingface.co/PGR-RVC/Wuthering_Waves_RVC_v2",
+      "format": "zip",
+      "source_url": "https://huggingface.co/PGR-RVC/Wuthering_Waves_RVC_v2/tree/e963beb4d997e9b0ce5794aa8a62bc66421a70f6/JP",
       "author": "PGR-RVC",
-      "license": "see-source",
+      "license": "openrail",
       "storage_type": "hf",
+      "language": "ja",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "鸣潮 RVC v2 合集，含日语菲比",
+      "notes": "鸣潮 RVC v2 合集，固定 revision e963beb4d997e9b0ce5794aa8a62bc66421a70f6。JP 目录含 PhoebeJP_e260_s7540_RVCv2_RMVPE .zip（扩展名前含空格）与 PhoebeCube_e490_s1470_RVCv2_RMVPE.zip。模型卡标注 openrail，不代表原始游戏配音与声优音色已获授权。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-spinningmelon-lingering-voices-tts",
+      "title": "lingering-voices-zh-en (Phoebe)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "gguf",
+      "source_url": "https://huggingface.co/spinningmelon/lingering-voices-zh-en",
+      "author": "spinningmelon",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "zh/en",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "基于 Breeze TTS 2 微调的多角色中英 TTS（48kHz GGUF，audio.cpp），含菲比 288 条/30.8 分钟游戏语音训练权重。模型卡声明 BreezeBlue Research and Non-Commercial License，仅限研究与非商业用途，原游戏录音权利归库洛游戏。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-spinningmelon-phoebe-ref-wav",
+      "title": "lingering-voices-zh-en (clips/phoebe.wav)",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "wav",
+      "source_url": "https://huggingface.co/spinningmelon/lingering-voices-zh-en/resolve/main/clips/phoebe.wav",
+      "author": "spinningmelon",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "菲比中文参考干声（WAV），clips.json 文本：「狂欢节当日，城中会搭建自由舞台，只要戴上面具，人人皆可参与演出。」SHA256: a46805743b6186b6326c8eb9ec42c126b028695a8d0f33ab9ad9dda62f5417ae。来源为作者游戏安装提取，未附再分发授权，仅索引外部链接。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-gdut4140-chubi-balance-sfx",
+      "title": "Phoebe-Chubi-DeepSeek-Balance",
+      "category": "voice-sfx",
+      "popularity_tag": "classic",
+      "format": "mp3",
+      "source_url": "https://github.com/gdut4140/Phoebe-Chubi-DeepSeek-Balance",
+      "author": "gdut4140",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "DSH 菲比啾比余额挂件，assets/ 含 feibe.mp3 与 feibe1~4.mp3 普通点击音效及 feibi.png 立绘；另有连点特殊音效 feiba.mp3（未试听前暂不开放预览）。仓库附 phoebe-widget-prompt.md。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-ai-hobbyist-wuthering-waves-datasets",
+      "title": "WutheringWaves_Dataset",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "7z",
+      "source_url": "https://modelscope.cn/datasets/aihobbyist/WutheringWaves_Dataset",
+      "author": "aihobbyist",
+      "license": "GPL-3.0",
+      "storage_type": "indexed",
+      "language": "multi",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "ModelScope 鸣潮 2.2 多语种完整语音整包（CN/JP/EN/KR），版本覆盖菲比登场，待解压核实角色清单。GitHub 说明见 https://github.com/AI-Hobbyist/WutheringWaves_Datasets。元数据标 GPL-3.0，原游戏配音权利另计。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-genius-society-wwtts",
+      "title": "wwTTS",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "python",
+      "source_url": "https://huggingface.co/datasets/Genius-Society/wwTTS",
+      "author": "Genius-Society",
+      "license": "CC-BY-NC-ND-4.0",
+      "storage_type": "hf",
+      "language": "multi",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "鸣潮 TTS 数据集整合加载脚本（指向 ModelScope 数据源），仓库本身无独立菲比单包音频，需配合脚本按需拉取。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-theater-ahyeon-phoebe-atelier",
+      "title": "phoebe-atelier",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/Theater-ahyeon/phoebe-atelier",
+      "author": "Theater-ahyeon",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "preview_url": "https://raw.githubusercontent.com/Theater-ahyeon/phoebe-atelier/main/phoebe-atelier/preview/render-light-hero.png",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "辉弦圣堂·菲比 DSH Web 主题皮肤（圣堂、月白圣金配色与双立绘设计参考），同人作品 CC BY-NC-SA 4.0，无独立角色人格提示词。",
+      "media_kind": "image",
+      "media_src": "https://raw.githubusercontent.com/Theater-ahyeon/phoebe-atelier/main/phoebe-atelier/preview/render-light-hero.png"
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-kurogames-official-profile-2-1",
+      "title": "鸣潮 2.1 版本菲比角色介绍",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://mc.kurogames.com/main/news/detail/2160",
+      "author": "Kuro Games",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "库洛游戏官方 2.1 版本菲比介绍页，作为隐海修会教士身份与性格设定的权威参考。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-biligame-wiki-illustration",
+      "title": "鸣潮 BWIKI · 共鸣者/菲比",
+      "category": "2d",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/%E5%85%B1%E9%B8%A3%E8%80%85/%E8%8F%B2%E6%AF%94",
+      "author": "BWIKI / Kuro Games",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "鸣潮 BWIKI 菲比词条页，含官方立绘与形象参考，原画版权归库洛游戏。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -950,6 +1184,472 @@
     },
     {
       "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-yinzilu-da-fei-yu-voice-zh",
+      "title": "da-fei-yu-girl-voice-zh",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "mp3/csv/txt",
+      "source_url": "https://modelscope.cn/datasets/YinZilu/da-fei-yu-girl-voice-zh",
+      "author": "YinZilu",
+      "license": "CC-BY-NC-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "v0.3.0（ID 221478）｜尹紫鹭幻想社整理的大肥鱼自调少女音色中文数据集：145 条带文本中文对白（MP3/CSV/TXT，约 18m29s，44.1kHz 单声道）+ 10 首歌 12 个演唱干声（建议仅索引对白子集以规避原曲版权）。LICENSE.md 实测为 CC BY-NC 4.0，美术另遵循 CC BY-NC-SA 4.0。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-whale-voice-rvc-indextts2",
+      "title": "whale-voice",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://github.com/2177302423qqcom-byte/whale-voice",
+      "author": "2177302423qqcom-byte",
+      "license": "MIT",
+      "storage_type": "indexed",
+      "language": "multi",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "鲸鱼娘语音合成与多语言 RVC 翻唱工具（IndexTTS2+R6）。models/ 含 3 套 RVC v2 权重（whale_breath_e20_s660.pth、whale_e330_s16170.pth、whale_ft_e35_s1295.pth）与 .index 及 SHA256 校验值；代码 MIT，声学权重需留意上游非商用边界。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-bbfang-dsh-pet-voice-fishy",
+      "title": "dsh-pet-voice-fishy",
+      "category": "voice-sfx",
+      "popularity_tag": "classic",
+      "format": "opus/tar.bz2",
+      "source_url": "https://github.com/bbfang2025-cyber/dsh-pet-voice-fishy",
+      "author": "bbfang2025-cyber",
+      "license": "MIT",
+      "storage_type": "release",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "DSH 桌宠「大肥鱼语音」播报插件（v1.6.0）。Release 含 414 条 Opus 24kHz 原声台词池（dsh-lib-yujie-v3.tar.bz2，337 日常 + 27 表情包 + 50 互动，约 4MB）以及鱼鱼酱/鱼鱼姐 Piper/ONNX 离线音色包（各约 58MB，限个人非商用；插件代码 MIT）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-iceaxeman-deepfish-voice",
+      "title": "DeepFish-voice",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/ICEAXEMAN/DeepFish-voice",
+      "author": "ICEAXEMAN",
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "storage_type": "indexed",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "大肥鱼 Live2D 桌宠日语语音分支：清单称 529 条预录日语台词（仓库检出 547 个 WAV，统计口径不同）并接入本机 GPT-SoVITS 实时合成（中文字幕、日语语音）。代码 PolyForm Noncommercial 1.0.0，语音授权另核；不含 Live2D 模型、Cubism SDK 及底模。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-luckui-dsh-singinglab",
+      "title": "dsh-singinglab",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/luckui/dsh-singinglab",
+      "author": "luckui",
+      "license": "MIT",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "「大肥鱼唱歌实验室」DSH 壁纸音乐播放器与学歌插件，内嵌 Applio/RVC 歌声训练管线与音高编辑器；歌声底模与训练语料须自备。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-kibsmdadah-character-cards",
+      "title": "dafeiyu-character-cards",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/kibsmdadah-lgtm/dafeiyu-character-cards",
+      "author": "kibsmdadah-lgtm",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "大肥鱼角色卡与人格目录：12 张新写中文角色卡、72 组对话示例、80 项社区人格标注与 TTS 音色目录，适配 AstrBot/QQ/SillyTavern。代码与原创文本 MIT，第三方原卡权利归原作者。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-linsport-dsh-whale-persona",
+      "title": "dsh-whale-persona",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "md",
+      "source_url": "https://github.com/linsport/dsh-whale-persona",
+      "author": "linsport",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "零依赖纯文本鲸鱼娘（大肥鱼）DSH 人设提示词原文：日常软糯、干活专业双模式。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-wytyken-awesome-whale-girl",
+      "title": "awesome-whale-girl",
+      "category": "repo",
+      "popularity_tag": "classic",
+      "format": "md",
+      "source_url": "https://github.com/wytyKen/awesome-whale-girl",
+      "author": "wytyKen",
+      "license": "CC0-1.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "鲸鱼娘生态资源精选总库（Awesome 列表），系统收录素材、人设、记忆、桌宠、3D/Live2D 与语音歌声项目。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-lmy414-ai-chan-sheets",
+      "title": "ai-chan-sheets",
+      "category": "2d",
+      "popularity_tag": "classic",
+      "format": "png",
+      "source_url": "https://github.com/lmy414/ai-chan-sheets",
+      "author": "lmy414",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "preview_url": "https://raw.githubusercontent.com/lmy414/ai-chan-sheets/main/docs/previews/03.webp",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "基于 ZipZipPipe 立绘补全的横版完整设定图（设定图/03_DeepSeek娘_鲸鱼娘/，另有第 12 项 Q 版冬装）：拆解为三视图、表情、服装与道具独立素材，侧背面含推定补全。补全部分 CC BY-NC-SA 4.0，禁止商用。",
+      "media_kind": "image",
+      "media_src": "https://raw.githubusercontent.com/lmy414/ai-chan-sheets/main/docs/previews/03.webp"
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-xiaoweigen-dafeiyu-assets",
+      "title": "deepseek-dafeiyu-assets",
+      "category": "2d",
+      "popularity_tag": "classic",
+      "format": "png",
+      "source_url": "https://github.com/xiaoweigen/deepseek-dafeiyu-assets",
+      "author": "xiaoweigen",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "大肥鱼/鲸鱼娘改编设定图库：含基础六视图及古风服装/发型、佩剑和长枪设定图。署名、非商业使用、相同方式共享。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-edmok-blue-fish-archive",
+      "title": "blue-fish-archive",
+      "category": "2d",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/EDMOK/blue-fish-archive",
+      "author": "EDMOK",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "蓝色大肥鱼档案馆：290 张原图与 64 张立绘的开放档案与静态站点，原仓库未配独立 LICENSE 文件，收录时标 see-source。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-tegnike-deepseek-chan-vrm",
+      "title": "deepseek-chan-vrm",
+      "category": "3d-mmd-vrm",
+      "popularity_tag": "classic",
+      "format": "vrm",
+      "source_url": "https://github.com/tegnike/deepseek-chan-vrm",
+      "author": "tegnike",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "基于 Charakuru 制作的 DeepSeek-chan VRM 1.0 三维模型（DeepSeek-chan.vrm），CC BY-NC-SA 4.0，可用于支持 VRM 的桌宠与直播工具。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-tegnike-qwen3-tts-voice",
+      "title": "deepseek-chan-vrm (Qwen3-TTS voice)",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "wav",
+      "source_url": "https://github.com/tegnike/deepseek-chan-vrm/tree/main/voice",
+      "author": "tegnike",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh/ja",
+      "preview_url": "https://raw.githubusercontent.com/tegnike/deepseek-chan-vrm/main/voice/samples/intro-chinese-mac-q4.mp3",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Qwen3-TTS 1.7B VoiceDesign 纯合成参考音（非真人训练、非官方），含 reference.wav（8.4s/24kHz 单声道，SHA256: d14c15bb975fab6dee2af4252598b922f98a0c76876763ff65b58fbf8793b464）与 5 条示例音频（含中文自我介绍），附完整 instruct 提示词与复现脚本。",
+      "media_kind": "audio",
+      "media_src": "https://raw.githubusercontent.com/tegnike/deepseek-chan-vrm/main/voice/samples/intro-chinese-mac-q4.mp3"
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-jingshendegege-live2d",
+      "title": "deepseek-niang-live2d",
+      "category": "2.5d-live2d",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/jingshendegege/deepseek-niang-live2d",
+      "author": "jingshendegege",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "DeepSeek 娘同人 Live2D 皮套与本地面捕网页（38 个表情与发色/眼色预设），完整模型包在 Releases，不含 Live2D Cubism Core。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-pekolandbbq-chibi-3d",
+      "title": "Deepseek-Dafeiyu-Chibi-3D-Model",
+      "category": "3d-mmd-vrm",
+      "popularity_tag": "classic",
+      "format": "glb",
+      "source_url": "https://github.com/PekolandBBQ/Deepseek-Dafeiyu-Chibi-3D-Model",
+      "author": "PekolandBBQ",
+      "license": "AGPL-3.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "大肥鱼 Q 版 3D 模型，含独立素体、8 套可换穿搭、布料动画及 Three.js 源码与可导出 GLB；角色形象遵循 CC BY-NC-SA 4.0 禁止商用。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-andersen216-live2d-pet",
+      "title": "dsh-whale-girl-live2d",
+      "category": "2.5d-live2d",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/Andersen216/dsh-whale-girl-live2d",
+      "author": "Andersen216",
+      "license": "MIT",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "DSH Web 界面 Live2D 鲸鱼娘桌宠，跟随 Agent 真实状态切换表情与动作。代码 MIT，模型与美术为 CC BY-NC-SA 4.0（署名上善无形、ZipZipPipe、氵六青），Cubism Core 独立许可。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
       "slug": "gemini-chan",
       "character": "Gemini 娘",
       "aliases": [
@@ -1076,7 +1776,7 @@
   "local_media": [],
   "stats": {
     "characters": 8,
-    "assets": 33,
+    "assets": 57,
     "toolchains": 2,
     "local_media": 0
   }
