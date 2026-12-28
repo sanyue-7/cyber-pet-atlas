@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/asset.schema.json",
+  "character": "GPT 娘",
+  "aliases": [
+    "ChatGPT娘",
+    "GP-Chan"
+  ],
+  "origin": "ChatGPT",
+  "summary": "从跨角色画集查找 GPT 娘的形象与设定。",
+  "tags": [
+    "ai-gijinka",
+    "gpt-chan"
+  ],
+  "assets": [
+    {
+      "id": "gpt-chan-tests4gptplay-ai-gijinka-art-world",
+      "title": "ai-gijinka-art-world",
+      "category": "2d",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
+      "author": "Tests4gptplay",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "AI 拟人世界观与视觉参考"
+    },
+    {
+      "id": "gpt-chan-shuaizenge-ai-girls",
+      "title": "ai-girls",
+      "category": "2d",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/shuaizenge/ai-girls",
+      "author": "shuaizenge",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "AI 少女素材合集"
+    }
+  ]
+}

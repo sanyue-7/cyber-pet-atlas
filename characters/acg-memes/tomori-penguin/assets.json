@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/asset.schema.json",
+  "character": "高松灯 / 凑企鹅 / 咕咕嘎嘎",
+  "aliases": [
+    "Tomori Takamatsu",
+    "Tomorin",
+    "凑企鹅",
+    "咕咕嘎嘎",
+    "Goo Goo Gaga"
+  ],
+  "origin": "BanG Dream! It's MyGO!!!!!",
+  "summary": "高松灯桌宠、Live2D 与语音模型。联动桌宠另见 Doro。",
+  "tags": [
+    "acg-memes",
+    "tomori-penguin"
+  ],
+  "assets": [
+    {
+      "id": "tomori-penguin-weiwoking-tomorin-codexpet",
+      "title": "tomorin-codexpet",
+      "category": "desktop-pet",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/weiwoking/tomorin-codexpet",
+      "author": "weiwoking",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Tomorin 动态 Codex 桌宠"
+    },
+    {
+      "id": "tomori-penguin-helpmeeadice-bandori-pet-rev",
+      "title": "BANDORI-PET-REV",
+      "category": "2.5d-live2d",
+      "popularity_tag": "classic",
+      "format": "live2d",
+      "source_url": "https://github.com/HELPMEEADICE/BANDORI-PET-REV",
+      "author": "HELPMEEADICE",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "BanG Dream! 多角色桌宠"
+    },
+    {
+      "id": "tomori-penguin-togetsudo-tomori-rvc",
+      "title": "tomori-rvc",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://huggingface.co/TogetsuDo/tomori-rvc",
+      "author": "TogetsuDo",
+      "license": "see-source",
+      "storage_type": "hf",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "高松灯 RVC v2"
+    },
+    {
+      "id": "tomori-penguin-wanlau-rvc-bangdream",
+      "title": "RVC_BanGDream",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://huggingface.co/Wanlau/RVC_BanGDream",
+      "author": "Wanlau",
+      "license": "see-source",
+      "storage_type": "hf",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "BanG Dream! RVC 合集"
+    }
+  ]
+}

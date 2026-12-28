@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/asset.schema.json",
+  "character": "Gemini 娘",
+  "aliases": [
+    "GEMMI-Chan"
+  ],
+  "origin": "Gemini",
+  "summary": "从 AI 拟人作品集查找 Gemini 娘的视觉参考。",
+  "tags": [
+    "ai-gijinka",
+    "gemini-chan"
+  ],
+  "assets": [
+    {
+      "id": "gemini-chan-tests4gptplay-ai-gijinka-art-world",
+      "title": "ai-gijinka-art-world",
+      "category": "2d",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
+      "author": "Tests4gptplay",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "AI 拟人世界观与视觉参考"
+    },
+    {
+      "id": "gemini-chan-shuaizenge-ai-girls",
+      "title": "ai-girls",
+      "category": "2d",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/shuaizenge/ai-girls",
+      "author": "shuaizenge",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "AI 少女素材合集"
+    }
+  ]
+}

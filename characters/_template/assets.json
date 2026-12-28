@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/asset.schema.json",
+  "character": "角色名",
+  "aliases": [],
+  "origin": "作品或项目",
+  "summary": "简介",
+  "tags": [],
+  "assets": []
+}

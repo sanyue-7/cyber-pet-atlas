@@ -1,0 +1,23 @@
+name: Submit character
+description: 提供原作、简介、分类、标签与公开参考来源。
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 角色名称与别名
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 详细说明
+      description: 提供原作、简介、分类、标签与公开参考来源。
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: 内容确认
+      options:
+        - label: 我确认提交内容仅含 SFW 资源，并已遵守贡献指南中的版权要求。
+          required: true

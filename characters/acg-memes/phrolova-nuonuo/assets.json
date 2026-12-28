@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/asset.schema.json",
+  "character": "弗洛洛 / 糯糯",
+  "aliases": [
+    "Phrolova",
+    "弗糯糯",
+    "糯糯"
+  ],
+  "origin": "鸣潮 / Wuthering Waves",
+  "summary": "弗洛洛中文语音转换模型。",
+  "tags": [
+    "acg-memes",
+    "phrolova-nuonuo"
+  ],
+  "assets": [
+    {
+      "id": "phrolova-nuonuo-richopera-phrolova-rvc-v2",
+      "title": "phrolova-rvc-v2",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://huggingface.co/Richopera/phrolova-rvc-v2",
+      "author": "Richopera",
+      "license": "see-source",
+      "storage_type": "hf",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "中文 RVC v2 模型"
+    }
+  ]
+}

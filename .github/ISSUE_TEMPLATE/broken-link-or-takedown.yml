@@ -1,0 +1,16 @@
+name: Broken link or takedown
+description: 说明失效地址或权利依据及期望处理方式。请勿公开敏感信息。
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 条目 ID 或路径
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 详细说明
+      description: 说明失效地址或权利依据及期望处理方式。请勿公开敏感信息。
+    validations:
+      required: true

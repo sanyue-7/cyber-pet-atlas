@@ -1,0 +1,18 @@
+[
+  {
+    "id": "rvc",
+    "name": "RVC WebUI",
+    "category": "voice-conversion",
+    "source_url": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+    "description": "将输入语音转换为目标音色",
+    "verified_at": "2026-12-28"
+  },
+  {
+    "id": "gpt-sovits",
+    "name": "GPT-SoVITS",
+    "category": "speech-synthesis",
+    "source_url": "https://github.com/RVC-Boss/GPT-SoVITS",
+    "description": "从文本与参考音频合成语音",
+    "verified_at": "2026-12-28"
+  }
+]

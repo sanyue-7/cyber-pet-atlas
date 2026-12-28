@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/asset.schema.json",
+  "character": "Doro",
+  "aliases": [
+    "Dorothy meme",
+    "粉毛小狗"
+  ],
+  "origin": "NIKKE",
+  "summary": "粉毛小狗的 Live2D 展示器与桌宠，含咕咕嘎嘎联动。",
+  "tags": [
+    "acg-memes",
+    "doro"
+  ],
+  "assets": [
+    {
+      "id": "doro-waterfeet-doropet-v2",
+      "title": "DoroPet_V2",
+      "category": "2.5d-live2d",
+      "popularity_tag": "classic",
+      "format": "live2d",
+      "source_url": "https://github.com/waterfeet/DoroPet_V2",
+      "author": "waterfeet",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "大语言模型与 Live2D 桌宠"
+    },
+    {
+      "id": "doro-wc-op-pet",
+      "title": "Pet",
+      "category": "desktop-pet",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/WC-OP/Pet",
+      "author": "WC-OP",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Godot 4 Doro 桌宠"
+    },
+    {
+      "id": "doro-hxsworrk-lab-doro-guga-desktop",
+      "title": "doro-guga-desktop",
+      "category": "desktop-pet",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/hxsworrk-lab/doro-guga-desktop",
+      "author": "hxsworrk-lab",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Windows 离线 Doro 与 Guga 桌宠"
+    },
+    {
+      "id": "doro-so0420-doro-live2d-web",
+      "title": "doro-live2d-web",
+      "category": "2.5d-live2d",
+      "popularity_tag": "classic",
+      "format": "live2d",
+      "source_url": "https://github.com/so0420/doro-live2d-web",
+      "author": "so0420",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "无需构建的 Cubism 网页查看器"
+    }
+  ]
+}

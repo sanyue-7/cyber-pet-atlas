@@ -1,0 +1,17 @@
+.TagStudio/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+
+# Keep large assets outside plain Git. Use Hugging Face, Releases or DVC.
+*.pth
+*.index
+*.safetensors
+*.mp4
+*.mov
+*.wav
+*.flac
+*.zip
+*.7z

@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schema/asset.schema.json",
+  "character": "菲比",
+  "aliases": [
+    "Phoebe",
+    "菲比啾比",
+    "菲八"
+  ],
+  "origin": "鸣潮 / Wuthering Waves",
+  "summary": "收录桌宠、表情与语音模型。「菲八」仅作为社区检索别名，本站严格限于 SFW 内容。",
+  "tags": [
+    "acg-memes",
+    "phoebe"
+  ],
+  "assets": [
+    {
+      "id": "phoebe-sherlidian01-web-phoebe-codex-pet",
+      "title": "phoebe-codex-pet",
+      "category": "desktop-pet",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/sherlidian01-web/phoebe-codex-pet",
+      "author": "sherlidian01-web",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "菲比啾比桌宠"
+    },
+    {
+      "id": "phoebe-genius-society-phoebe-chubby",
+      "title": "phoebe_chubby",
+      "category": "repo",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://github.com/Genius-Society/phoebe_chubby",
+      "author": "Genius-Society",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "菲比 Chubby 同人梗网页"
+    },
+    {
+      "id": "phoebe-shirachino-astrbot-phoebe-meme-pack",
+      "title": "astrbot-Phoebe-meme-pack",
+      "category": "meme-image",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/shirachino/astrbot-Phoebe-meme-pack",
+      "author": "shirachino",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "AstrBot 菲比表情包插件"
+    },
+    {
+      "id": "phoebe-pgr-rvc-wuthering-waves-rvc-v2",
+      "title": "Wuthering_Waves_RVC_v2",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://huggingface.co/PGR-RVC/Wuthering_Waves_RVC_v2",
+      "author": "PGR-RVC",
+      "license": "see-source",
+      "storage_type": "hf",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "鸣潮 RVC v2 合集，含日语菲比"
+    }
+  ]
+}

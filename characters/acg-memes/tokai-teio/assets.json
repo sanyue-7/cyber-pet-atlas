@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/asset.schema.json",
+  "character": "东海帝王",
+  "aliases": [
+    "Tokai Teio",
+    "トウカイテイオー"
+  ],
+  "origin": "赛马娘 / Umamusume",
+  "summary": "东海帝王单角色模型与赛马娘模型合集。",
+  "tags": [
+    "acg-memes",
+    "tokai-teio"
+  ],
+  "assets": [
+    {
+      "id": "tokai-teio-togetsudo-teio-rvc",
+      "title": "teio-rvc",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://huggingface.co/TogetsuDo/teio-rvc",
+      "author": "TogetsuDo",
+      "license": "see-source",
+      "storage_type": "hf",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "东海帝王 RVC v2 40k"
+    },
+    {
+      "id": "tokai-teio-tlme-rvc-umamusume",
+      "title": "RVC-Umamusume",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://huggingface.co/TLME/RVC-Umamusume",
+      "author": "TLME",
+      "license": "see-source",
+      "storage_type": "hf",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "赛马娘 RVC 合集，含东海帝王"
+    },
+    {
+      "id": "tokai-teio-kohaku12-rvc-models",
+      "title": "RVC-MODELS",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://huggingface.co/kohaku12/RVC-MODELS",
+      "author": "kohaku12",
+      "license": "see-source",
+      "storage_type": "hf",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "RVC 权重包，含东海帝王"
+    },
+    {
+      "id": "tokai-teio-kree-so-vits-svc4-0-tokai-teio",
+      "title": "so-vits-svc4.0-Tokai-Teio",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "other",
+      "source_url": "https://huggingface.co/Kree/so-vits-svc4.0-Tokai-Teio",
+      "author": "Kree",
+      "license": "see-source",
+      "storage_type": "hf",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "东海帝王 so-vits-svc 4.0"
+    }
+  ]
+}
