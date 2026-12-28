@@ -1,5 +1,7 @@
 # Cyber Pet Atlas · 赛博萌宠图鉴
 
+**[在线预览 / Live Site](https://sanyue-7.github.io/cyber-pet-atlas/)** · [语音指南 / Voices](voices/) · [相关项目 / Related repos](related-repos/) · [贡献 / Contributing](CONTRIBUTING.md) · [变更 / Changelog](CHANGELOG.md)
+
 按角色查找桌宠、表情、视觉设定与语音模型。点进角色页查看来源，程序可直接读取各目录的 `assets.json`。
 
 Browse desktop pets, memes, artwork and voice models by character. Each page links to upstream projects and includes a machine-readable catalog.
@@ -15,11 +17,11 @@ Browse desktop pets, memes, artwork and voice models by character. Each page lin
 | [Doro](characters/acg-memes/doro/) | Dorothy meme | 4 |
 | [东海帝王](characters/acg-memes/tokai-teio/) | Tokai Teio | 4 |
 
-[语音指南 / Voices](voices/) · [相关项目 / Related repos](related-repos/) · [贡献 / Contributing](CONTRIBUTING.md) · [变更 / Changelog](CHANGELOG.md)
+## [网页预览 / Web Preview](https://sanyue-7.github.io/cyber-pet-atlas/)
 
-## [网页预览](site/index.html)
+在线访问：**[https://sanyue-7.github.io/cyber-pet-atlas/](https://sanyue-7.github.io/cyber-pet-atlas/)**（支持别名搜索、明暗切换、本地音频/视频/图片拖入试听）。
 
-运行 `python scripts/build_site.py`，打开 `site/index.html`，或运行 `python -m http.server 8000 -d site` 后访问 [localhost:8000](http://localhost:8000/)。  
+本地运行：`python scripts/build_site.py`，打开 `site/index.html`，或运行 `python -m http.server 8000 -d site` 后访问 [localhost:8000](http://localhost:8000/)。  
 将获准公开的音频、视频或图片放入 `characters/<group>/<slug>/preview/` 后重新构建即可预览。拖入网页的文件只在本机打开。
 
 ## 存储与工具 / Storage and tools
