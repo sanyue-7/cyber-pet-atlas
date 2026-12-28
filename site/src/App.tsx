@@ -140,16 +140,49 @@ export function App() {
     });
   }, [catalog, selectedSlug, query]);
 
-  const categoryCounts = useMemo(() => {
+  // Scoped assets for category counts (respects selected character, search, previewOnly)
+  const categoryScopeAssets = useMemo(() => {
     if (!catalog) return [];
+    const q = query.trim().toLowerCase();
+    return catalog.assets.filter((item) => {
+      if (selectedSlug && item.slug !== selectedSlug) return false;
+      if (previewOnly && item.media_kind === "none") return false;
+      if (q) {
+        const hay = [
+          item.title,
+          item.notes || "",
+          item.author,
+          item.character,
+          ...item.aliases,
+          ...item.tags,
+          item.format,
+          item.category,
+          CATEGORY_LABELS[item.category] || "",
+        ]
+          .join(" ")
+          .toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }, [catalog, selectedSlug, previewOnly, query]);
+
+  const categoryCounts = useMemo(() => {
     const map = new Map<string, number>();
-    catalog.assets.forEach((it) => {
+    categoryScopeAssets.forEach((it) => {
       map.set(it.category, (map.get(it.category) || 0) + 1);
     });
     return Array.from(map.entries())
       .map(([cat, count]) => ({ category: cat, count }))
       .sort((a, b) => b.count - a.count);
-  }, [catalog]);
+  }, [categoryScopeAssets]);
+
+  // Reset category filter if switching character/search leaves current category empty
+  useEffect(() => {
+    if (!category || !catalog) return;
+    const stillValid = categoryCounts.some((row) => row.category === category);
+    if (!stillValid) setCategory("");
+  }, [category, categoryCounts, catalog]);
 
   const activeCharacter = useMemo(
     () => catalog?.characters.find((c) => c.slug === selectedSlug),
@@ -527,7 +560,8 @@ export function App() {
                   <div className="mb-5 lg:hidden">
                     <MobileCharacterRailAndDrawer
                       characters={catalog.characters}
-                      totalAssets={catalog.stats.assets}
+                      totalAssets={categoryScopeAssets.length}
+                      allAssetsCount={catalog.stats.assets}
                       selectedSlug={selectedSlug}
                       onSelectSlug={setSelectedSlug}
                       category={category}
@@ -572,7 +606,7 @@ export function App() {
                   <AssetCatalog
                     activeCharacter={activeCharacter}
                     assets={filteredAssets}
-                    totalAssetsCount={catalog.stats.assets}
+                    totalAssetsCount={categoryScopeAssets.length}
                     category={category}
                     onCategoryChange={setCategory}
                     categoryCounts={categoryCounts}

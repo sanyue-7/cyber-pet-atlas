@@ -11,6 +11,7 @@ import type { CharacterEntry } from "@/types/catalog";
 interface CharacterNavProps {
   characters: CharacterEntry[];
   totalAssets: number;
+  allAssetsCount?: number;
   selectedSlug: string;
   onSelectSlug: (slug: string) => void;
   category: string;
@@ -141,6 +142,7 @@ function SidebarItem({
 export function MobileCharacterRailAndDrawer({
   characters,
   totalAssets,
+  allAssetsCount,
   selectedSlug,
   onSelectSlug,
   category,
@@ -168,7 +170,9 @@ export function MobileCharacterRailAndDrawer({
           )}
         >
           <span>全部</span>
-          <span className="tabular-nums opacity-70">{totalAssets}</span>
+          <span className="tabular-nums opacity-70">
+            {allAssetsCount ?? totalAssets}
+          </span>
         </button>
 
         {characters.map((ch) => {

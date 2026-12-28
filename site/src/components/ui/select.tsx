@@ -37,7 +37,7 @@ const SelectContent = React.forwardRef<
       position={position}
       sideOffset={6}
       className={cn(
-        "glass-float z-50 max-h-80 min-w-[10rem] overflow-hidden rounded-2xl p-1.5 text-[var(--ink)]",
+        "glass-menu z-50 max-h-80 min-w-[11rem] overflow-hidden rounded-2xl p-1.5 text-[var(--ink)]",
         className
       )}
       {...props}

@@ -180,26 +180,14 @@ export function AssetCatalog({
 
       {/* Header & filter toolbar */}
       <section aria-label="筛选与视图控制" className="mb-5">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-          <div className="min-w-0">
-            <div className="flex items-baseline gap-2.5">
-              <h1 className="truncate text-[26px] font-semibold leading-tight tracking-tight text-[var(--ink)] sm:text-[30px]">
-                {activeCharacter ? activeCharacter.character : "全部角色"}
-              </h1>
-              <span className="shrink-0 tabular-nums text-[14px] font-medium text-[var(--ink-muted)]">
-                {assets.length} 条资源
-              </span>
-            </div>
-            {activeCharacter && (
-              <p className="mt-1.5 max-w-[65ch] text-[13.5px] leading-relaxed text-[var(--ink-secondary)]">
-                {activeCharacter.aliases.length > 0 && (
-                  <span className="text-[var(--ink-muted)]">
-                    别名：{activeCharacter.aliases.join(" / ")} ·{" "}
-                  </span>
-                )}
-                {activeCharacter.summary}
-              </p>
-            )}
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex min-w-0 items-baseline gap-2.5">
+            <h1 className="truncate text-[26px] font-semibold leading-tight tracking-tight text-[var(--ink)] sm:text-[30px]">
+              {activeCharacter ? activeCharacter.character : "全部角色"}
+            </h1>
+            <span className="shrink-0 tabular-nums text-[14px] font-medium text-[var(--ink-muted)]">
+              {assets.length} 条资源
+            </span>
           </div>
 
           <div className="flex shrink-0 flex-wrap items-center gap-2.5">
@@ -286,6 +274,17 @@ export function AssetCatalog({
             </div>
           </div>
         </div>
+
+        {activeCharacter && (
+          <p className="mt-2 max-w-[72ch] text-[13.5px] leading-relaxed text-[var(--ink-secondary)]">
+            {activeCharacter.aliases.length > 0 && (
+              <span className="text-[var(--ink-muted)]">
+                别名：{activeCharacter.aliases.join(" / ")} ·{" "}
+              </span>
+            )}
+            {activeCharacter.summary}
+          </p>
+        )}
       </section>
 
       {/* Catalog cards / rows */}

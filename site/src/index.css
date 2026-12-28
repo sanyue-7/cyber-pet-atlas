@@ -8,8 +8,9 @@
   --surface-elevated: #ffffff;
   --surface-tinted: #ececf0;
   --surface-hover: #f2f2f6;
-  --glass-bg: rgba(255, 255, 255, 0.72);
-  --glass-bg-strong: rgba(255, 255, 255, 0.86);
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --glass-bg-strong: rgba(255, 255, 255, 0.92);
+  --menu-bg: rgba(255, 255, 255, 0.96);
   --glass-border: rgba(0, 0, 0, 0.06);
   --hairline: rgba(0, 0, 0, 0.06);
   --hairline-strong: rgba(0, 0, 0, 0.12);
@@ -38,8 +39,9 @@
   --surface-elevated: #2c2c2e;
   --surface-tinted: #242426;
   --surface-hover: #28282b;
-  --glass-bg: rgba(28, 28, 30, 0.72);
-  --glass-bg-strong: rgba(28, 28, 30, 0.88);
+  --glass-bg: rgba(28, 28, 30, 0.78);
+  --glass-bg-strong: rgba(28, 28, 30, 0.92);
+  --menu-bg: rgba(34, 34, 38, 0.96);
   --glass-border: rgba(255, 255, 255, 0.09);
   --hairline: rgba(255, 255, 255, 0.08);
   --hairline-strong: rgba(255, 255, 255, 0.16);
@@ -106,15 +108,20 @@
 
 .glass-bar {
   background-color: var(--glass-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  @apply backdrop-blur-2xl backdrop-saturate-150;
   border-color: var(--glass-border);
 }
 
 .glass-float {
   background-color: var(--glass-bg-strong);
-  backdrop-filter: blur(32px) saturate(190%);
-  -webkit-backdrop-filter: blur(32px) saturate(190%);
+  @apply backdrop-blur-2xl backdrop-saturate-150;
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-float);
+}
+
+.glass-menu {
+  background-color: var(--menu-bg);
+  @apply backdrop-blur-2xl backdrop-saturate-150;
   border: 1px solid var(--glass-border);
   box-shadow: var(--shadow-float);
 }
