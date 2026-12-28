@@ -53,9 +53,10 @@
       "author": "TogetsuDo",
       "license": "see-source",
       "storage_type": "hf",
+      "language": "ja/zh",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "高松灯 RVC v2"
+      "notes": "高松灯 RVC v2 40k（revision 38147a63386d278c60abf0e7f4c48559b1d2ec5d），含 tomori.pth 与 tomori.index。非官方换声模型。"
     },
     {
       "id": "tomori-penguin-wanlau-rvc-bangdream",
@@ -69,7 +70,96 @@
       "storage_type": "hf",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "BanG Dream! RVC 合集"
+      "notes": "BanG Dream! RVC 合集（revision 7f73089d0c405d605e90d76484b8679ad50fb85a），含 Tomori_v2/Tomori_v2.pth、对应 .index 及 png/ttomori1.png。数据注明来自 Bestdori，仅限学习交流。"
+    },
+    {
+      "id": "tomori-penguin-decous-gpt-sovits-v2pro",
+      "title": "Bandori-MyGO-AveMujica-GPT-SoVITS-v2Pro",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "ckpt",
+      "source_url": "https://huggingface.co/decous/Bandori-MyGO-AveMujica-GPT-SoVITS-v2Pro",
+      "author": "decous",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "MyGO GPT-SoVITS v2Pro 合集（revision 6d8cb3f4922d79cd3e1c05bf398a9d5da476bd3a），含 GPT_weights_v2Pro/mygo_tomori_v2pro.ckpt 与 demos/tomori_intro_ja_30s.wav（未见独立 tomori .pth）。仅限个人非商业研究与同人创作，禁止冒充声优。"
+    },
+    {
+      "id": "tomori-penguin-decous-emotion-refs",
+      "title": "Tomori 情绪参考音频 (decous)",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "wav/csv",
+      "source_url": "https://huggingface.co/decous/Bandori-MyGO-AveMujica-GPT-SoVITS-v2Pro/tree/6d8cb3f4922d79cd3e1c05bf398a9d5da476bd3a/references/tomori",
+      "author": "decous",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "高松灯分情绪日语参考音频（01_core_real/ 含 deadpan/excited/neutral/playful/serious/soft 等原声与合成情境参考及 CSV）。仅限非商业学习研究，禁止冒充声优。"
+    },
+    {
+      "id": "tomori-penguin-wlwolf56-gpt-sovits-v25",
+      "title": "gpt-sovits-model (高松灯 V2.5)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "ckpt/pth",
+      "source_url": "https://huggingface.co/WLWolf56/gpt-sovits-model",
+      "author": "WLWolf56",
+      "license": "see-source",
+      "storage_type": "hf",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "混合仓库（revision 8ca20dd1f84feda57396531ef5413130a5d9cc60），仅索引高松灯文件：动漫/mygo/gpt/高松灯V2.5-e20.ckpt 与动漫/mygo/sovits/高松灯V2.5_e60_s600.pth。"
+    },
+    {
+      "id": "tomori-penguin-starrydark-qwen3-tts",
+      "title": "BanG_Dream_Qwen3_TTS",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "safetensors",
+      "source_url": "https://huggingface.co/starrydark/BanG_Dream_Qwen3_TTS",
+      "author": "starrydark",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "multi",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "多语种（ja/zh/en）Qwen3-TTS 非官方微调（revision 2facd0fdd6a4ebf5f99275a44681d040aa13ca51），说话人 ID mygo_tomori；作者标注灯的音色偏通用，优先级低于 GPT-SoVITS。"
+    },
+    {
+      "id": "tomori-penguin-bushimo-official-profile",
+      "title": "BanG Dream! 官方角色档案 · 高松燈",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://bang-dream.bushimo.jp/character/mygo/takamatsu-tomori/",
+      "author": "Bushiroad / Craft Egg",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "高松灯官方角色介绍与立绘参考页，作为标准形象与人设的权威依据。"
+    },
+    {
+      "id": "tomori-penguin-miyago9267-mygo-searcher",
+      "title": "MyGO-Searcher",
+      "category": "meme-image",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/miyago9267/MyGO-Searcher",
+      "author": "miyago9267",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "MyGO!!!!! 动画截图与梗图检索工具，使用前需逐图核查 SFW 与版权。"
     }
   ]
 }

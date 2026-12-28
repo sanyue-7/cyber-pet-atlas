@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:44:15.025070+00:00",
+  "generated_at": "2026-12-28T06:17:20.824379+00:00",
   "characters": [
     {
       "character": "Doro",
@@ -15,7 +15,7 @@
       ],
       "group": "acg-memes",
       "slug": "doro",
-      "count": 4
+      "count": 6
     },
     {
       "character": "菲比",
@@ -49,7 +49,7 @@
       ],
       "group": "acg-memes",
       "slug": "phrolova-nuonuo",
-      "count": 1
+      "count": 10
     },
     {
       "character": "东海帝王",
@@ -65,7 +65,7 @@
       ],
       "group": "acg-memes",
       "slug": "tokai-teio",
-      "count": 4
+      "count": 6
     },
     {
       "character": "高松灯 / 凑企鹅 / 咕咕嘎嘎",
@@ -84,7 +84,7 @@
       ],
       "group": "acg-memes",
       "slug": "tomori-penguin",
-      "count": 4
+      "count": 10
     },
     {
       "character": "DeepSeek 鲸鱼娘",
@@ -116,7 +116,7 @@
       ],
       "group": "ai-gijinka",
       "slug": "gemini-chan",
-      "count": 2
+      "count": 12
     },
     {
       "character": "GPT 娘",
@@ -132,7 +132,7 @@
       ],
       "group": "ai-gijinka",
       "slug": "gpt-chan",
-      "count": 2
+      "count": 10
     }
   ],
   "assets": [
@@ -182,11 +182,11 @@
       "format": "repo",
       "source_url": "https://github.com/WC-OP/Pet",
       "author": "WC-OP",
-      "license": "see-source",
+      "license": "GPL-3.0",
       "storage_type": "indexed",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "Godot 4 Doro 桌宠",
+      "notes": "Godot 4 Doro 桌宠（代码 GPL-3.0，不自动延伸至第三方角色素材）。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -236,11 +236,65 @@
       "format": "live2d",
       "source_url": "https://github.com/so0420/doro-live2d-web",
       "author": "so0420",
+      "license": "MIT",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "无需构建的 Cubism 网页查看器（MIT 仅覆盖仓库自有代码，第三方运行时与 Live2D 模型各自独立许可）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "doro",
+      "character": "Doro",
+      "aliases": [
+        "Dorothy meme",
+        "粉毛小狗"
+      ],
+      "tags": [
+        "acg-memes",
+        "doro"
+      ],
+      "id": "doro-voicemod-tuna-doro-meme-sfx",
+      "title": "This Doro meme made me cry",
+      "category": "voice-sfx",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://tuna.voicemod.net/sound/ff5624ba-b773-4661-912f-a30b6e6e7bfe",
+      "author": "DampingIntensiveOverdrive4438",
       "license": "see-source",
       "storage_type": "indexed",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "无需构建的 Cubism 网页查看器",
+      "notes": "NIKKE Doro 梗音效页面（待试听确认音频内容与版权，暂不设为可播放预览）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "doro",
+      "character": "Doro",
+      "aliases": [
+        "Dorothy meme",
+        "粉毛小狗"
+      ],
+      "tags": [
+        "acg-memes",
+        "doro"
+      ],
+      "id": "doro-sketchfab-tau-doro-3d",
+      "title": "DORO!!!!!",
+      "category": "3d-mmd-vrm",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://sketchfab.com/3d-models/doro-9362912660ce497faf36e3bebd548448",
+      "author": "Tau / Lelahel",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Sketchfab Doro 3D 造型参考（仅作预览参考，未确认下载授权与 VRM/MMD 格式）。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -612,9 +666,270 @@
       "author": "Richopera",
       "license": "see-source",
       "storage_type": "hf",
+      "language": "zh",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "中文 RVC v2 模型",
+      "notes": "中文 RVC v2 模型（revision 748960b9025493f0dcba54fab32c5f76ecc2a65a），含 Phrolova.index 与 20 份权重（末轮 Phrolova_200e_39200s.pth）。自定义 richopera-voice-model-license-v2.0：仅限个人非商用推理，禁止再分发权重。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phrolova-nuonuo",
+      "character": "弗洛洛 / 糯糯",
+      "aliases": [
+        "Phrolova",
+        "弗糯糯",
+        "糯糯"
+      ],
+      "tags": [
+        "acg-memes",
+        "phrolova-nuonuo"
+      ],
+      "id": "phrolova-nuonuo-richopera-zh-gpt-sovits",
+      "title": "Phrolova-zh-gpt-sovits-v2proplus",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "ckpt/pth",
+      "source_url": "https://huggingface.co/Richopera/Phrolova-zh-gpt-sovits-v2proplus",
+      "author": "Richopera",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "弗洛洛中文 GPT-SoVITS v2ProPlus 模型。遵循 richopera-voice-model-license-v2.0：仅限个人非商业创作，须署名配音者与训练者，禁止再分发权重。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phrolova-nuonuo",
+      "character": "弗洛洛 / 糯糯",
+      "aliases": [
+        "Phrolova",
+        "弗糯糯",
+        "糯糯"
+      ],
+      "tags": [
+        "acg-memes",
+        "phrolova-nuonuo"
+      ],
+      "id": "phrolova-nuonuo-richopera-en-gpt-sovits",
+      "title": "phrolova-en-gpt-sovits-v2proplus",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "ckpt/pth",
+      "source_url": "https://huggingface.co/Richopera/phrolova-en-gpt-sovits-v2proplus",
+      "author": "Richopera",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "en",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "弗洛洛英文 GPT-SoVITS v2ProPlus 模型。遵循 richopera-voice-model-license-v2.0，仅索引外部链接。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phrolova-nuonuo",
+      "character": "弗洛洛 / 糯糯",
+      "aliases": [
+        "Phrolova",
+        "弗糯糯",
+        "糯糯"
+      ],
+      "tags": [
+        "acg-memes",
+        "phrolova-nuonuo"
+      ],
+      "id": "phrolova-nuonuo-richopera-en-rvc-v2",
+      "title": "phrolova-en-rvc-v2",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://huggingface.co/Richopera/phrolova-en-rvc-v2",
+      "author": "Richopera",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "en",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "弗洛洛英文 RVC v2 模型。遵循 richopera-voice-model-license-v2.0，仅索引外部链接。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phrolova-nuonuo",
+      "character": "弗洛洛 / 糯糯",
+      "aliases": [
+        "Phrolova",
+        "弗糯糯",
+        "糯糯"
+      ],
+      "tags": [
+        "acg-memes",
+        "phrolova-nuonuo"
+      ],
+      "id": "phrolova-nuonuo-pgr-rvc-wuthering-waves-jp",
+      "title": "Wuthering_Waves_RVC_v2 (Phrolova JP)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "zip",
+      "source_url": "https://huggingface.co/PGR-RVC/Wuthering_Waves_RVC_v2/tree/e963beb4d997e9b0ce5794aa8a62bc66421a70f6/JP",
+      "author": "PGR-RVC",
+      "license": "openrail",
+      "storage_type": "hf",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "鸣潮 RVC v2 合集（revision e963beb4d997e9b0ce5794aa8a62bc66421a70f6），JP 目录含 PhrolovaJP_e570_s16530_RVCv2_RMVPE.zip。模型卡标 openrail，不代表原始配音已获授权。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phrolova-nuonuo",
+      "character": "弗洛洛 / 糯糯",
+      "aliases": [
+        "Phrolova",
+        "弗糯糯",
+        "糯糯"
+      ],
+      "tags": [
+        "acg-memes",
+        "phrolova-nuonuo"
+      ],
+      "id": "phrolova-nuonuo-yshdouble-phrolova-voice",
+      "title": "phrolova_voice",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "ckpt/pth",
+      "source_url": "https://huggingface.co/yshdouble/phrolova_voice",
+      "author": "yshdouble",
+      "license": "Apache-2.0",
+      "storage_type": "hf",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "候选 GPT-SoVITS 权重（phrolova-e15.ckpt 与 phrolova_test_e8_s800.pth），模型卡标 Apache-2.0，缺少语种与版本说明，仅作候选索引。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phrolova-nuonuo",
+      "character": "弗洛洛 / 糯糯",
+      "aliases": [
+        "Phrolova",
+        "弗糯糯",
+        "糯糯"
+      ],
+      "tags": [
+        "acg-memes",
+        "phrolova-nuonuo"
+      ],
+      "id": "phrolova-nuonuo-richopera-zh-voice-dataset",
+      "title": "Phrolova-zh-voice",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "7z",
+      "source_url": "https://huggingface.co/datasets/Richopera/Phrolova-zh-voice",
+      "author": "Richopera",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "弗洛洛中文参考语音数据集（11 个文件）。HF 为 gated: auto 需申请登录访问；自定义 richopera-voice-dataset-noncommercial-v2.0。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phrolova-nuonuo",
+      "character": "弗洛洛 / 糯糯",
+      "aliases": [
+        "Phrolova",
+        "弗糯糯",
+        "糯糯"
+      ],
+      "tags": [
+        "acg-memes",
+        "phrolova-nuonuo"
+      ],
+      "id": "phrolova-nuonuo-richopera-en-voice-dataset",
+      "title": "Phrolova-en-voice",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "7z",
+      "source_url": "https://huggingface.co/datasets/Richopera/Phrolova-en-voice",
+      "author": "Richopera",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "en",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "弗洛洛英文参考语音数据集（7 个文件）。HF 为 gated: auto 需申请登录访问；自定义 richopera-voice-dataset-noncommercial-v2.0。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phrolova-nuonuo",
+      "character": "弗洛洛 / 糯糯",
+      "aliases": [
+        "Phrolova",
+        "弗糯糯",
+        "糯糯"
+      ],
+      "tags": [
+        "acg-memes",
+        "phrolova-nuonuo"
+      ],
+      "id": "phrolova-nuonuo-biligame-wiki-illustration",
+      "title": "鸣潮 BWIKI · 共鸣者/弗洛洛",
+      "category": "2d",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://wiki.biligame.com/wutheringwaves/%E5%85%B1%E9%B8%A3%E8%80%85/%E5%BC%97%E6%B4%9B%E6%B4%9B",
+      "author": "BWIKI / Kuro Games",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "鸣潮 BWIKI 弗洛洛词条与立绘参考，原画版权归库洛游戏。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phrolova-nuonuo",
+      "character": "弗洛洛 / 糯糯",
+      "aliases": [
+        "Phrolova",
+        "弗糯糯",
+        "糯糯"
+      ],
+      "tags": [
+        "acg-memes",
+        "phrolova-nuonuo"
+      ],
+      "id": "phrolova-nuonuo-yuanaruru-profile",
+      "title": "Yuanaruru 鸣潮 Wiki · 弗洛洛档案",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://yuanaruru.com/wuwa-wiki/zh-cn/resonators/phrolova/profile/",
+      "author": "Yuanaruru",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "弗洛洛社区整理角色档案与设定参考。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -639,9 +954,10 @@
       "author": "TogetsuDo",
       "license": "see-source",
       "storage_type": "hf",
+      "language": "ja/zh",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "东海帝王 RVC v2 40k",
+      "notes": "东海帝王 RVC v2 40k（revision 15a6fb155d74c21fb5d005afe2e78ee6dec516e5），含 teio.pth 与 added_IVF1142_Flat_nprobe_1_teio_v2.index。非官方换声模型。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -664,11 +980,12 @@
       "format": "pth/index",
       "source_url": "https://huggingface.co/TLME/RVC-Umamusume",
       "author": "TLME",
-      "license": "see-source",
+      "license": "MIT",
       "storage_type": "hf",
+      "language": "ja",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "赛马娘 RVC 合集，含东海帝王",
+      "notes": "赛马娘 RVC 合集（revision 49cc012b5ad11274a33d61affb11723ec854f944），Models/东海帝皇(トウカイテイオー)/ 含 v1/v2 两套 .pth 与 .index。代码/模型卡 MIT，原始录音权利另计。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -688,14 +1005,14 @@
       "title": "RVC-MODELS",
       "category": "voice-model",
       "popularity_tag": "classic",
-      "format": "pth/index",
+      "format": "zip",
       "source_url": "https://huggingface.co/kohaku12/RVC-MODELS",
       "author": "kohaku12",
-      "license": "see-source",
+      "license": "openrail",
       "storage_type": "hf",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "RVC 权重包，含东海帝王",
+      "notes": "RVC 权重合集（revision 40f8a852ff6eac97045b24f3620eb831974c8ce8），含 Tokai Teio (Uma Musume) - Weights Model.zip。模型卡标 openrail，包内文件待核实。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -715,14 +1032,70 @@
       "title": "so-vits-svc4.0-Tokai-Teio",
       "category": "voice-model",
       "popularity_tag": "classic",
-      "format": "other",
+      "format": "pth/pt",
       "source_url": "https://huggingface.co/Kree/so-vits-svc4.0-Tokai-Teio",
       "author": "Kree",
-      "license": "see-source",
+      "license": "MIT",
       "storage_type": "hf",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "东海帝王 so-vits-svc 4.0",
+      "notes": "东海帝王 so-vits-svc 4.0 44k（revision ed5f65d7eb0b7dc7a8917bb5da6a5ed2c715ed25），含 G_28000.pth 及 Tokai-Teio/ 多检查点与 kmeans_10000.pt；README 要求标明出处。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "tokai-teio",
+      "character": "东海帝王",
+      "aliases": [
+        "Tokai Teio",
+        "トウカイテイオー"
+      ],
+      "tags": [
+        "acg-memes",
+        "tokai-teio"
+      ],
+      "id": "tokai-teio-tlme-voice-transcription",
+      "title": "Umamusume-voice-transcription",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "zip",
+      "source_url": "https://huggingface.co/datasets/TLME/Umamusume-voice-transcription",
+      "author": "TLME",
+      "license": "MIT",
+      "storage_type": "hf",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "赛马娘日语语音转写数据集（revision 6bbfff85267f656bf2d665b21f9980fffffc1558），含 东海帝皇(トウカイテイオー).zip（README 标约 1074.095 秒）。是否全干声及原始录音授权待核实。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "tokai-teio",
+      "character": "东海帝王",
+      "aliases": [
+        "Tokai Teio",
+        "トウカイテイオー"
+      ],
+      "tags": [
+        "acg-memes",
+        "tokai-teio"
+      ],
+      "id": "tokai-teio-cygames-official-profile",
+      "title": "ウマ娘 官方角色档案 · トウカイテイオー",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://umamusume.jp/character/tokaiteio",
+      "author": "Cygames",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "赛马娘官方角色档案页，含制服/胜负服/原案立绘参考与官方语音试听入口（仅索引，不直链提取）。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -810,9 +1183,10 @@
       "author": "TogetsuDo",
       "license": "see-source",
       "storage_type": "hf",
+      "language": "ja/zh",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "高松灯 RVC v2",
+      "notes": "高松灯 RVC v2 40k（revision 38147a63386d278c60abf0e7f4c48559b1d2ec5d），含 tomori.pth 与 tomori.index。非官方换声模型。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -842,7 +1216,192 @@
       "storage_type": "hf",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "BanG Dream! RVC 合集",
+      "notes": "BanG Dream! RVC 合集（revision 7f73089d0c405d605e90d76484b8679ad50fb85a），含 Tomori_v2/Tomori_v2.pth、对应 .index 及 png/ttomori1.png。数据注明来自 Bestdori，仅限学习交流。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "tomori-penguin",
+      "character": "高松灯 / 凑企鹅 / 咕咕嘎嘎",
+      "aliases": [
+        "Tomori Takamatsu",
+        "Tomorin",
+        "凑企鹅",
+        "咕咕嘎嘎",
+        "Goo Goo Gaga"
+      ],
+      "tags": [
+        "acg-memes",
+        "tomori-penguin"
+      ],
+      "id": "tomori-penguin-decous-gpt-sovits-v2pro",
+      "title": "Bandori-MyGO-AveMujica-GPT-SoVITS-v2Pro",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "ckpt",
+      "source_url": "https://huggingface.co/decous/Bandori-MyGO-AveMujica-GPT-SoVITS-v2Pro",
+      "author": "decous",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "MyGO GPT-SoVITS v2Pro 合集（revision 6d8cb3f4922d79cd3e1c05bf398a9d5da476bd3a），含 GPT_weights_v2Pro/mygo_tomori_v2pro.ckpt 与 demos/tomori_intro_ja_30s.wav（未见独立 tomori .pth）。仅限个人非商业研究与同人创作，禁止冒充声优。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "tomori-penguin",
+      "character": "高松灯 / 凑企鹅 / 咕咕嘎嘎",
+      "aliases": [
+        "Tomori Takamatsu",
+        "Tomorin",
+        "凑企鹅",
+        "咕咕嘎嘎",
+        "Goo Goo Gaga"
+      ],
+      "tags": [
+        "acg-memes",
+        "tomori-penguin"
+      ],
+      "id": "tomori-penguin-decous-emotion-refs",
+      "title": "Tomori 情绪参考音频 (decous)",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "wav/csv",
+      "source_url": "https://huggingface.co/decous/Bandori-MyGO-AveMujica-GPT-SoVITS-v2Pro/tree/6d8cb3f4922d79cd3e1c05bf398a9d5da476bd3a/references/tomori",
+      "author": "decous",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "高松灯分情绪日语参考音频（01_core_real/ 含 deadpan/excited/neutral/playful/serious/soft 等原声与合成情境参考及 CSV）。仅限非商业学习研究，禁止冒充声优。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "tomori-penguin",
+      "character": "高松灯 / 凑企鹅 / 咕咕嘎嘎",
+      "aliases": [
+        "Tomori Takamatsu",
+        "Tomorin",
+        "凑企鹅",
+        "咕咕嘎嘎",
+        "Goo Goo Gaga"
+      ],
+      "tags": [
+        "acg-memes",
+        "tomori-penguin"
+      ],
+      "id": "tomori-penguin-wlwolf56-gpt-sovits-v25",
+      "title": "gpt-sovits-model (高松灯 V2.5)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "ckpt/pth",
+      "source_url": "https://huggingface.co/WLWolf56/gpt-sovits-model",
+      "author": "WLWolf56",
+      "license": "see-source",
+      "storage_type": "hf",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "混合仓库（revision 8ca20dd1f84feda57396531ef5413130a5d9cc60），仅索引高松灯文件：动漫/mygo/gpt/高松灯V2.5-e20.ckpt 与动漫/mygo/sovits/高松灯V2.5_e60_s600.pth。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "tomori-penguin",
+      "character": "高松灯 / 凑企鹅 / 咕咕嘎嘎",
+      "aliases": [
+        "Tomori Takamatsu",
+        "Tomorin",
+        "凑企鹅",
+        "咕咕嘎嘎",
+        "Goo Goo Gaga"
+      ],
+      "tags": [
+        "acg-memes",
+        "tomori-penguin"
+      ],
+      "id": "tomori-penguin-starrydark-qwen3-tts",
+      "title": "BanG_Dream_Qwen3_TTS",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "safetensors",
+      "source_url": "https://huggingface.co/starrydark/BanG_Dream_Qwen3_TTS",
+      "author": "starrydark",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "multi",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "多语种（ja/zh/en）Qwen3-TTS 非官方微调（revision 2facd0fdd6a4ebf5f99275a44681d040aa13ca51），说话人 ID mygo_tomori；作者标注灯的音色偏通用，优先级低于 GPT-SoVITS。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "tomori-penguin",
+      "character": "高松灯 / 凑企鹅 / 咕咕嘎嘎",
+      "aliases": [
+        "Tomori Takamatsu",
+        "Tomorin",
+        "凑企鹅",
+        "咕咕嘎嘎",
+        "Goo Goo Gaga"
+      ],
+      "tags": [
+        "acg-memes",
+        "tomori-penguin"
+      ],
+      "id": "tomori-penguin-bushimo-official-profile",
+      "title": "BanG Dream! 官方角色档案 · 高松燈",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://bang-dream.bushimo.jp/character/mygo/takamatsu-tomori/",
+      "author": "Bushiroad / Craft Egg",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "高松灯官方角色介绍与立绘参考页，作为标准形象与人设的权威依据。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "tomori-penguin",
+      "character": "高松灯 / 凑企鹅 / 咕咕嘎嘎",
+      "aliases": [
+        "Tomori Takamatsu",
+        "Tomorin",
+        "凑企鹅",
+        "咕咕嘎嘎",
+        "Goo Goo Gaga"
+      ],
+      "tags": [
+        "acg-memes",
+        "tomori-penguin"
+      ],
+      "id": "tomori-penguin-miyago9267-mygo-searcher",
+      "title": "MyGO-Searcher",
+      "category": "meme-image",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/miyago9267/MyGO-Searcher",
+      "author": "miyago9267",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "MyGO!!!!! 动画截图与梗图检索工具，使用前需逐图核查 SFW 与版权。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -1696,7 +2255,278 @@
       "storage_type": "indexed",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "AI 少女素材合集",
+      "notes": "AI 少女素材合集（含 characters/gemini/README.md 原始立绘与 Q 版来源说明）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gemini-chan",
+      "character": "Gemini 娘",
+      "aliases": [
+        "GEMMI-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gemini-chan"
+      ],
+      "id": "gemini-chan-lmy414-sheet-10",
+      "title": "ai-chan-sheets (10 Gemini娘)",
+      "category": "2d",
+      "popularity_tag": "classic",
+      "format": "webp",
+      "source_url": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/10_Gemini%E5%A8%98",
+      "author": "lmy414",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "preview_url": "https://raw.githubusercontent.com/lmy414/ai-chan-sheets/main/docs/previews/10.webp",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Gemini 娘四角星猫耳完整设定图（原设署名 ZipZipPipe，补全部分 CC BY-NC-SA 4.0，已目检为 SFW 设定板）。",
+      "media_kind": "image",
+      "media_src": "https://raw.githubusercontent.com/lmy414/ai-chan-sheets/main/docs/previews/10.webp"
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gemini-chan",
+      "character": "Gemini 娘",
+      "aliases": [
+        "GEMMI-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gemini-chan"
+      ],
+      "id": "gemini-chan-lmy414-prompt-10-a01",
+      "title": "ai-chan-sheets (10 正面三视图提示词 JSON)",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "json",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-chan-sheets/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/10_Gemini%E5%A8%98/%E6%8F%90%E7%A4%BA%E8%AF%8D/A01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E6%AD%A3%E9%9D%A2.json",
+      "author": "lmy414",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Gemini 娘正面三视图标准生图提示词 JSON（需配合参考图使用）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gemini-chan",
+      "character": "Gemini 娘",
+      "aliases": [
+        "GEMMI-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gemini-chan"
+      ],
+      "id": "gemini-chan-tests4gptplay-char-doc",
+      "title": "ai-gijinka-art-world (characters/gemini.md)",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "md",
+      "source_url": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/main/characters/gemini.md",
+      "author": "Tests4gptplay",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Gemini 娘猫系形象设定文档（许可仅适用于整理创作，第三方原图另核）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gemini-chan",
+      "character": "Gemini 娘",
+      "aliases": [
+        "GEMMI-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gemini-chan"
+      ],
+      "id": "gemini-chan-lokicorvus-crosspet-persona",
+      "title": "crosspet (characters/gemini/character.json)",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "json",
+      "source_url": "https://raw.githubusercontent.com/lokicorvus/crosspet/HEAD/characters/gemini/character.json",
+      "author": "lokicorvus",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "CrossPet Gemini 娘角色设定与日常交互台词 JSON。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gemini-chan",
+      "character": "Gemini 娘",
+      "aliases": [
+        "GEMMI-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gemini-chan"
+      ],
+      "id": "gemini-chan-ashechol-geminichan-rig",
+      "title": "GeminiChan (WebGL 分件形象包)",
+      "category": "2.5d-live2d",
+      "popularity_tag": "classic",
+      "format": "webgl",
+      "source_url": "https://github.com/Ashechol/GeminiChan",
+      "author": "Ashechol",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "星辰猫娘 WebGL 分件变形形象包（kit.createRig、眼神追踪与约 40 种动作表情，非 Cubism .moc3）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gemini-chan",
+      "character": "Gemini 娘",
+      "aliases": [
+        "GEMMI-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gemini-chan"
+      ],
+      "id": "gemini-chan-gpgpchan-gemmi-chan",
+      "title": "GEMMI-Chan",
+      "category": "desktop-pet",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/gpgpchan-svg/GEMMI-Chan",
+      "author": "gpgpchan-svg",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "ko",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Python PNG 帧动画 GEMMI-Chan 桌宠，未附明确 LICENSE。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gemini-chan",
+      "character": "Gemini 娘",
+      "aliases": [
+        "GEMMI-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gemini-chan"
+      ],
+      "id": "gemini-chan-xuan52766-agy-gemini-chan",
+      "title": "agy-gemini-chan",
+      "category": "desktop-pet",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/Xuan52766/agy-gemini-chan",
+      "author": "Xuan52766",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh-TW",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Gemini-chan 本机 AI 伴侣（Antigravity），自定义及上游许可，仅索引。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gemini-chan",
+      "character": "Gemini 娘",
+      "aliases": [
+        "GEMMI-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gemini-chan"
+      ],
+      "id": "gemini-chan-willyky920-pixel-gemini-chan",
+      "title": "pixel-gemini-chan",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/WillYKY920/pixel-gemini-chan",
+      "author": "WillYKY920",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "en",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Pixel Gemini-chan 动态像素主题。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gemini-chan",
+      "character": "Gemini 娘",
+      "aliases": [
+        "GEMMI-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gemini-chan"
+      ],
+      "id": "gemini-chan-blycr-christmas-theme",
+      "title": "antigravity-theme-gemini-chan",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/blycr/antigravity-theme-gemini-chan",
+      "author": "blycr",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "en",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Gemini-chan 圣诞冬日像素主题。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gemini-chan",
+      "character": "Gemini 娘",
+      "aliases": [
+        "GEMMI-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gemini-chan"
+      ],
+      "id": "gemini-chan-lmy414-ai-girl-stickers-gemini",
+      "title": "ai-girl-stickers (large/gemini)",
+      "category": "meme-image",
+      "popularity_tag": "classic",
+      "format": "webp",
+      "source_url": "https://github.com/lmy414/ai-girl-stickers/tree/main/dist/submissions/large/gemini",
+      "author": "lmy414",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Gemini 娘社区投稿表情包目录，版权归各原作者，使用前需逐张核查 SFW 与授权。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -1750,7 +2580,232 @@
       "storage_type": "indexed",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "AI 少女素材合集",
+      "notes": "AI 少女素材合集（含 characters/gpt/README.md 原始立绘与 Q 版来源说明）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gpt-chan",
+      "character": "GPT 娘",
+      "aliases": [
+        "ChatGPT娘",
+        "GP-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gpt-chan"
+      ],
+      "id": "gpt-chan-lmy414-sheet-02-white-dragon",
+      "title": "ai-chan-sheets (02 GPT娘 白龙娘)",
+      "category": "2d",
+      "popularity_tag": "classic",
+      "format": "webp",
+      "source_url": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98",
+      "author": "lmy414",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "preview_url": "https://raw.githubusercontent.com/lmy414/ai-chan-sheets/main/docs/previews/02.webp",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "GPT 娘白龙娘完整设定图（三视图/表情/服装/道具，原设署名 ZipZipPipe，补全部分 CC BY-NC-SA 4.0，已目检为 SFW 设定板）。",
+      "media_kind": "image",
+      "media_src": "https://raw.githubusercontent.com/lmy414/ai-chan-sheets/main/docs/previews/02.webp"
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gpt-chan",
+      "character": "GPT 娘",
+      "aliases": [
+        "ChatGPT娘",
+        "GP-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gpt-chan"
+      ],
+      "id": "gpt-chan-lmy414-prompt-02-a01",
+      "title": "ai-chan-sheets (02 正面三视图提示词 JSON)",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "json",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-chan-sheets/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E6%8F%90%E7%A4%BA%E8%AF%8D/A01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E6%AD%A3%E9%9D%A2.json",
+      "author": "lmy414",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "GPT 娘正面三视图标准生图提示词 JSON（需配合参考图使用）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gpt-chan",
+      "character": "GPT 娘",
+      "aliases": [
+        "ChatGPT娘",
+        "GP-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gpt-chan"
+      ],
+      "id": "gpt-chan-lmy414-sheet-13-chibi",
+      "title": "ai-chan-sheets (13 GPT娘 Q版白紫龙娘)",
+      "category": "2d",
+      "popularity_tag": "classic",
+      "format": "webp",
+      "source_url": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/13_GPT%E5%A8%98_Q%E7%89%88%E7%99%BD%E7%B4%AB%E9%BE%99%E5%A8%98",
+      "author": "lmy414",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "GPT 娘 Q 版白紫龙娘完整设定图；上游作者未标注，仅索引目录不挂接 preview_url。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gpt-chan",
+      "character": "GPT 娘",
+      "aliases": [
+        "ChatGPT娘",
+        "GP-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gpt-chan"
+      ],
+      "id": "gpt-chan-tests4gptplay-char-doc",
+      "title": "ai-gijinka-art-world (characters/gpt.md)",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "md",
+      "source_url": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/main/characters/gpt.md",
+      "author": "Tests4gptplay",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "GPT 娘白龙形象设定文档（许可仅适用于整理创作，第三方原图另核）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gpt-chan",
+      "character": "GPT 娘",
+      "aliases": [
+        "ChatGPT娘",
+        "GP-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gpt-chan"
+      ],
+      "id": "gpt-chan-lokicorvus-crosspet-persona",
+      "title": "crosspet (characters/gpt/character.json)",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "json",
+      "source_url": "https://raw.githubusercontent.com/lokicorvus/crosspet/HEAD/characters/gpt/character.json",
+      "author": "lokicorvus",
+      "license": "CC-BY-NC-SA-4.0",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "CrossPet GPT 娘角色设定与日常交互台词 JSON（含问候/待机/倾听）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gpt-chan",
+      "character": "GPT 娘",
+      "aliases": [
+        "ChatGPT娘",
+        "GP-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gpt-chan"
+      ],
+      "id": "gpt-chan-sharrrr-gpt-chan-pet",
+      "title": "GPT-Chan (防御龙桌宠)",
+      "category": "desktop-pet",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/sharrrr/GPT-Chan",
+      "author": "sharrrr",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Windows GPT 娘桌宠，署名 CrossPet 素材（CC BY-NC-SA 4.0）与原设 ZipZipPipe。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gpt-chan",
+      "character": "GPT 娘",
+      "aliases": [
+        "ChatGPT娘",
+        "GP-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gpt-chan"
+      ],
+      "id": "gpt-chan-gpgpchan-gp-chan",
+      "title": "GP-Chan",
+      "category": "desktop-pet",
+      "popularity_tag": "classic",
+      "format": "repo",
+      "source_url": "https://github.com/gpgpchan-svg/GP-Chan",
+      "author": "gpgpchan-svg",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "ko",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Python PNG 帧动画 GP-Chan 桌宠，未附明确 LICENSE。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "gpt-chan",
+      "character": "GPT 娘",
+      "aliases": [
+        "ChatGPT娘",
+        "GP-Chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "gpt-chan"
+      ],
+      "id": "gpt-chan-lmy414-ai-girl-stickers-gpt",
+      "title": "ai-girl-stickers (large/gpt)",
+      "category": "meme-image",
+      "popularity_tag": "classic",
+      "format": "webp",
+      "source_url": "https://github.com/lmy414/ai-girl-stickers/tree/main/dist/submissions/large/gpt",
+      "author": "lmy414",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "GPT 娘社区投稿表情包目录，版权归各原作者，使用前需逐张核查 SFW 与授权。",
       "media_kind": "none",
       "media_src": ""
     }
@@ -1776,7 +2831,7 @@
   "local_media": [],
   "stats": {
     "characters": 8,
-    "assets": 57,
+    "assets": 94,
     "toolchains": 2,
     "local_media": 0
   }

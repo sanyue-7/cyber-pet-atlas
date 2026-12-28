@@ -22,9 +22,10 @@
       "author": "TogetsuDo",
       "license": "see-source",
       "storage_type": "hf",
+      "language": "ja/zh",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "东海帝王 RVC v2 40k"
+      "notes": "东海帝王 RVC v2 40k（revision 15a6fb155d74c21fb5d005afe2e78ee6dec516e5），含 teio.pth 与 added_IVF1142_Flat_nprobe_1_teio_v2.index。非官方换声模型。"
     },
     {
       "id": "tokai-teio-tlme-rvc-umamusume",
@@ -34,39 +35,70 @@
       "format": "pth/index",
       "source_url": "https://huggingface.co/TLME/RVC-Umamusume",
       "author": "TLME",
-      "license": "see-source",
+      "license": "MIT",
       "storage_type": "hf",
+      "language": "ja",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "赛马娘 RVC 合集，含东海帝王"
+      "notes": "赛马娘 RVC 合集（revision 49cc012b5ad11274a33d61affb11723ec854f944），Models/东海帝皇(トウカイテイオー)/ 含 v1/v2 两套 .pth 与 .index。代码/模型卡 MIT，原始录音权利另计。"
     },
     {
       "id": "tokai-teio-kohaku12-rvc-models",
       "title": "RVC-MODELS",
       "category": "voice-model",
       "popularity_tag": "classic",
-      "format": "pth/index",
+      "format": "zip",
       "source_url": "https://huggingface.co/kohaku12/RVC-MODELS",
       "author": "kohaku12",
-      "license": "see-source",
+      "license": "openrail",
       "storage_type": "hf",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "RVC 权重包，含东海帝王"
+      "notes": "RVC 权重合集（revision 40f8a852ff6eac97045b24f3620eb831974c8ce8），含 Tokai Teio (Uma Musume) - Weights Model.zip。模型卡标 openrail，包内文件待核实。"
     },
     {
       "id": "tokai-teio-kree-so-vits-svc4-0-tokai-teio",
       "title": "so-vits-svc4.0-Tokai-Teio",
       "category": "voice-model",
       "popularity_tag": "classic",
-      "format": "other",
+      "format": "pth/pt",
       "source_url": "https://huggingface.co/Kree/so-vits-svc4.0-Tokai-Teio",
       "author": "Kree",
-      "license": "see-source",
+      "license": "MIT",
       "storage_type": "hf",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "东海帝王 so-vits-svc 4.0"
+      "notes": "东海帝王 so-vits-svc 4.0 44k（revision ed5f65d7eb0b7dc7a8917bb5da6a5ed2c715ed25），含 G_28000.pth 及 Tokai-Teio/ 多检查点与 kmeans_10000.pt；README 要求标明出处。"
+    },
+    {
+      "id": "tokai-teio-tlme-voice-transcription",
+      "title": "Umamusume-voice-transcription",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "zip",
+      "source_url": "https://huggingface.co/datasets/TLME/Umamusume-voice-transcription",
+      "author": "TLME",
+      "license": "MIT",
+      "storage_type": "hf",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "赛马娘日语语音转写数据集（revision 6bbfff85267f656bf2d665b21f9980fffffc1558），含 东海帝皇(トウカイテイオー).zip（README 标约 1074.095 秒）。是否全干声及原始录音授权待核实。"
+    },
+    {
+      "id": "tokai-teio-cygames-official-profile",
+      "title": "ウマ娘 官方角色档案 · トウカイテイオー",
+      "category": "theme-persona",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://umamusume.jp/character/tokaiteio",
+      "author": "Cygames",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "赛马娘官方角色档案页，含制服/胜负服/原案立绘参考与官方语音试听入口（仅索引，不直链提取）。"
     }
   ]
 }

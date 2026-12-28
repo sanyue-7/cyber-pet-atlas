@@ -34,11 +34,11 @@
       "format": "repo",
       "source_url": "https://github.com/WC-OP/Pet",
       "author": "WC-OP",
-      "license": "see-source",
+      "license": "GPL-3.0",
       "storage_type": "indexed",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "Godot 4 Doro 桌宠"
+      "notes": "Godot 4 Doro 桌宠（代码 GPL-3.0，不自动延伸至第三方角色素材）。"
     },
     {
       "id": "doro-hxsworrk-lab-doro-guga-desktop",
@@ -62,11 +62,39 @@
       "format": "live2d",
       "source_url": "https://github.com/so0420/doro-live2d-web",
       "author": "so0420",
+      "license": "MIT",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "无需构建的 Cubism 网页查看器（MIT 仅覆盖仓库自有代码，第三方运行时与 Live2D 模型各自独立许可）。"
+    },
+    {
+      "id": "doro-voicemod-tuna-doro-meme-sfx",
+      "title": "This Doro meme made me cry",
+      "category": "voice-sfx",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://tuna.voicemod.net/sound/ff5624ba-b773-4661-912f-a30b6e6e7bfe",
+      "author": "DampingIntensiveOverdrive4438",
       "license": "see-source",
       "storage_type": "indexed",
       "nsfw": false,
       "verified_at": "2026-12-28",
-      "notes": "无需构建的 Cubism 网页查看器"
+      "notes": "NIKKE Doro 梗音效页面（待试听确认音频内容与版权，暂不设为可播放预览）。"
+    },
+    {
+      "id": "doro-sketchfab-tau-doro-3d",
+      "title": "DORO!!!!!",
+      "category": "3d-mmd-vrm",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://sketchfab.com/3d-models/doro-9362912660ce497faf36e3bebd548448",
+      "author": "Tau / Lelahel",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Sketchfab Doro 3D 造型参考（仅作预览参考，未确认下载授权与 VRM/MMD 格式）。"
     }
   ]
 }
