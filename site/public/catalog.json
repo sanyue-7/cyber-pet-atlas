@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:17:20.824379+00:00",
+  "generated_at": "2026-12-28T06:28:22.561140+00:00",
   "characters": [
     {
       "character": "Doro",
@@ -32,7 +32,7 @@
       ],
       "group": "acg-memes",
       "slug": "phoebe",
-      "count": 12
+      "count": 17
     },
     {
       "character": "弗洛洛 / 糯糯",
@@ -101,7 +101,7 @@
       ],
       "group": "ai-gijinka",
       "slug": "deepseek-whale",
-      "count": 28
+      "count": 36
     },
     {
       "character": "Gemini 娘",
@@ -641,6 +641,151 @@
       "nsfw": false,
       "verified_at": "2026-12-28",
       "notes": "鸣潮 BWIKI 菲比词条页，含官方立绘与形象参考，原画版权归库洛游戏。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-igidn-wuwa-voice-en",
+      "title": "wuwa-voice-EN (Phoebe)",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "parquet",
+      "source_url": "https://huggingface.co/datasets/igidn/wuwa-voice-EN",
+      "author": "igidn",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "en",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "英文原声 Parquet 数据集（revision 02ebf3b1329c5fb7c45fbefa041f5e4dc7672c37）。已核实 row_idx=4 为 speaker=Phoebe（speaker_id=1475，en_vo_ActivityRoleTrial_21_1.wav）。原游戏录音版权归库洛游戏，仅索引来源页。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-fish-audio-ja",
+      "title": "Fish Audio · 菲比啾比 (日语)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://fish.audio/m/7e52b4dcc011429791b9eef0faf520a1/",
+      "author": "Fish Audio 社区",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Fish Audio 社区托管音色（仅在线服务调用，无权重下载权）。公开样音文本「ベイビ～チューべ！ベイビ～チューべ！」，非官方合成示例，待人工试听确认音色一致性。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-fish-audio-zh",
+      "title": "Fish Audio · 菲比啾比 (中文)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://fish.audio/m/e1ae69fdddca49349d5b686e2ef7f5c7/",
+      "author": "Fish Audio 社区",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Fish Audio 社区托管音色（仅在线服务调用，无权重下载权）。公开样音开头「菲比啾比，快跑！」，非官方合成示例。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-fish-audio-en",
+      "title": "Fish Audio · 菲比啾比 (英文)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://fish.audio/m/3420ff42a8934c1a95c66a2d8321ff09/",
+      "author": "Fish Audio 社区",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "en",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Fish Audio 社区托管音色（仅在线服务调用，无权重下载权）。公开样音含「Fipie, fipie, chupie」，非官方合成示例。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "acg-memes",
+      "slug": "phoebe",
+      "character": "菲比",
+      "aliases": [
+        "Phoebe",
+        "菲比啾比",
+        "菲八"
+      ],
+      "tags": [
+        "acg-memes",
+        "phoebe"
+      ],
+      "id": "phoebe-fish-audio-multi",
+      "title": "Fish Audio · 菲比啾比 (多语言)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://fish.audio/m/7ce52d332de84d17a80f8a46e7063107/",
+      "author": "Fish Audio 社区",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "multi",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Fish Audio 社区托管音色（ja/en/zh，仅在线服务调用，无权重下载权）。公开样音开头「Baby Chubby! Baby Chubby!」，非官方合成示例。",
       "media_kind": "none",
       "media_src": ""
     },
@@ -2209,6 +2354,238 @@
     },
     {
       "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-yxengram-digitallife-voice",
+      "title": "digitallife-dafeiyu-voice",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "onnx",
+      "source_url": "https://huggingface.co/yxengram/digitallife-dafeiyu-voice",
+      "author": "yxengram",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "DigitalLife 中文 MeloTTS 离线音色（revision 59fb905450），FP32 ONNX opset 17 / 44.1kHz，含 model.onnx、词典、FST 与 DaFeiYuVoice.json 校验。使用尹紫鹭幻想社 CC BY-NC 4.0 数据训练，限非商业使用（non-commercial-use-see-notice）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-yukikaze-rvc-v2-40k",
+      "title": "DaFeiYu_rvc_v2_40k",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "pth/index",
+      "source_url": "https://huggingface.co/YukiKaze1337/DaFeiYu_rvc_v2_40k",
+      "author": "YukiKaze1337",
+      "license": "see-source",
+      "storage_type": "hf",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "大肥鱼 RVC v2 40k f0 音色转换权重（revision ee6b15f729），含 dafeiyu.pth 与 added_IVF1314_Flat_nprobe_1_dafeiyu_v2.index（227 段中文合成女声训练）。注意许可冲突：模型卡元数据标 MIT，正文与演示页限个人非商业使用，按非商业对待。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-yukikaze-rvc-dataset",
+      "title": "dafeiyu-rvc-dataset",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "wav",
+      "source_url": "https://huggingface.co/datasets/YukiKaze1337/dafeiyu-rvc-dataset",
+      "author": "YukiKaze1337",
+      "license": "CC-BY-NC-4.0",
+      "storage_type": "hf",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "非真人中文合成音 RVC 训练集（revision 622315360f，non-gated）：audio/raw 145 条 44.1kHz WAV（约 18.5m）+ audio/sliced 227 条 40kHz 切片（约 11.1m），无转写文本。建议作为衍生训练集登记避免与 YinZilu 重复计数。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-yukikaze-rvc-demo-space",
+      "title": "dafeiyu-rvc-v2-40k (Space 例音)",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "wav",
+      "source_url": "https://huggingface.co/spaces/YukiKaze1337/dafeiyu-rvc-v2-40k",
+      "author": "YukiKaze1337",
+      "license": "CC-BY-NC-4.0",
+      "storage_type": "hf",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "RVC 在线演示 Space（revision 7ad4995aee），含训练集中文例音 assets/dafeiyu_zh.wav（实测 200 audio/wave，待人工试听后决定是否设预览；另外两条英语音频非本角色）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-yinzilu-da-fei-yu-voice-ja",
+      "title": "da-fei-yu-girl-voice-ja",
+      "category": "voice-ref",
+      "popularity_tag": "classic",
+      "format": "wav",
+      "source_url": "https://modelscope.cn/datasets/YinZilu/da-fei-yu-girl-voice-ja",
+      "author": "YinZilu",
+      "license": "CC-BY-NC-4.0",
+      "storage_type": "indexed",
+      "language": "ja",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "v0.1.0｜尹紫鹭幻想社大肥鱼日语合成语音集：81 条唯一语音（796.8s，44.1kHz 单声道），附日文转写、中文译文及 GPT-SoVITS/RVC 准备脚本。含 9 条轻声标签，建议逐条筛选；安全例音 dwg_ja_0004.wav（午休提醒，neutral）。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-fish-audio-dafeiyu",
+      "title": "Fish Audio · 大肥鱼",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://fish.audio/m/0a4c4605149e4dcebc4288fbb9101180/",
+      "author": "Fish Audio 社区",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Fish Audio 公开托管音色（visibility=public，无下载权重，仅在线服务调用）。样音文案：「你好，我是小鲸鱼，不是大肥鱼！」，清晰活泼年轻女声。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-fish-audio-dafeiyu-v2",
+      "title": "Fish Audio · 大肥鱼v2",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "html",
+      "source_url": "https://fish.audio/m/7e65658155f24b47a6e1b1e971866e6e/",
+      "author": "Fish Audio 社区",
+      "license": "see-source",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Fish Audio 公开托管音色（无下载权重，仅在线服务调用）。样音自称鲸鱼娘，活泼俏皮、偏短视频主持感。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
+      "slug": "deepseek-whale",
+      "character": "DeepSeek 鲸鱼娘",
+      "aliases": [
+        "蓝色大肥鱼",
+        "Whale-chan",
+        "DeepSeek-chan"
+      ],
+      "tags": [
+        "ai-gijinka",
+        "deepseek-whale"
+      ],
+      "id": "deepseek-whale-yushui2022-qwen3-tts-presets",
+      "title": "dafeiyu-live (Qwen3-TTS 语气预设)",
+      "category": "voice-model",
+      "popularity_tag": "classic",
+      "format": "python",
+      "source_url": "https://raw.githubusercontent.com/yushui2022/dafeiyu-live/HEAD/tts/server.py",
+      "author": "yushui2022",
+      "license": "MIT",
+      "storage_type": "indexed",
+      "language": "zh",
+      "nsfw": false,
+      "verified_at": "2026-12-28",
+      "notes": "Apple Silicon MLX 版 Qwen3-TTS 1.7B CustomVoice 服务端脚本，内置鲸鱼娘三套 instruct 语气提示（lively/soft/warm）。无独立角色权重，代码 MIT，底模许可另计。",
+      "media_kind": "none",
+      "media_src": ""
+    },
+    {
+      "group": "ai-gijinka",
       "slug": "gemini-chan",
       "character": "Gemini 娘",
       "aliases": [
@@ -2831,7 +3208,7 @@
   "local_media": [],
   "stats": {
     "characters": 8,
-    "assets": 94,
+    "assets": 107,
     "toolchains": 2,
     "local_media": 0
   }

@@ -18,5 +18,10 @@
 | theme-persona | [phoebe-atelier](https://github.com/Theater-ahyeon/phoebe-atelier) | 辉弦圣堂·菲比 DSH Web 主题皮肤 |
 | theme-persona | [鸣潮 2.1 版本菲比角色介绍](https://mc.kurogames.com/main/news/detail/2160) | 库洛官方人设与性格依据 |
 | 2d | [鸣潮 BWIKI · 共鸣者/菲比](https://wiki.biligame.com/wutheringwaves/%E5%85%B1%E9%B8%A3%E8%80%85/%E8%8F%B2%E6%AF%94) | 官方立绘与视觉设定参考 |
+| voice-ref | [wuwa-voice-EN (Phoebe)](https://huggingface.co/datasets/igidn/wuwa-voice-EN) | 英文原声 Parquet 数据集（已核实 Phoebe 样本） |
+| voice-model | [Fish Audio · 菲比啾比 (日语)](https://fish.audio/m/7e52b4dcc011429791b9eef0faf520a1/) | 托管音色页（日语短梗样音） |
+| voice-model | [Fish Audio · 菲比啾比 (中文)](https://fish.audio/m/e1ae69fdddca49349d5b686e2ef7f5c7/) | 托管音色页（中文样音） |
+| voice-model | [Fish Audio · 菲比啾比 (英文)](https://fish.audio/m/3420ff42a8934c1a95c66a2d8321ff09/) | 托管音色页（英文样音） |
+| voice-model | [Fish Audio · 菲比啾比 (多语言)](https://fish.audio/m/7ce52d332de84d17a80f8a46e7063107/) | 托管音色页（ja/en/zh） |
 
 [完整元数据](assets.json) · [返回图鉴](../../../README.md)

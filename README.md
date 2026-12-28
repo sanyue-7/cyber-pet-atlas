@@ -8,10 +8,10 @@ Browse desktop pets, memes, artwork and voice models by character. Each page lin
 
 | 角色 / Character | 别名 / Alias | 条目 / Entries |
 | --- | --- | ---: |
-| [DeepSeek 鲸鱼娘](characters/ai-gijinka/deepseek-whale/) | 蓝色大肥鱼 | 28 |
+| [DeepSeek 鲸鱼娘](characters/ai-gijinka/deepseek-whale/) | 蓝色大肥鱼 | 36 |
 | [GPT 娘](characters/ai-gijinka/gpt-chan/) | ChatGPT娘 | 10 |
 | [Gemini 娘](characters/ai-gijinka/gemini-chan/) | GEMMI-Chan | 12 |
-| [菲比](characters/acg-memes/phoebe/) | Phoebe | 12 |
+| [菲比](characters/acg-memes/phoebe/) | Phoebe | 17 |
 | [弗洛洛 / 糯糯](characters/acg-memes/phrolova-nuonuo/) | Phrolova | 10 |
 | [高松灯 / 凑企鹅 / 咕咕嘎嘎](characters/acg-memes/tomori-penguin/) | Tomori Takamatsu | 10 |
 | [Doro](characters/acg-memes/doro/) | Dorothy meme | 6 |

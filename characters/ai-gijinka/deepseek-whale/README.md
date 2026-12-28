@@ -34,5 +34,13 @@ DeepSeek · 蓝色大肥鱼 / Whale-chan / DeepSeek-chan
 | 2.5d-live2d | [deepseek-niang-live2d](https://github.com/jingshendegege/deepseek-niang-live2d) | 同人 Live2D 皮套与本地面捕网页 |
 | 3d-mmd-vrm | [Deepseek-Dafeiyu-Chibi-3D-Model](https://github.com/PekolandBBQ/Deepseek-Dafeiyu-Chibi-3D-Model) | Q 版 3D 模型、8 套穿搭与 GLB |
 | 2.5d-live2d | [dsh-whale-girl-live2d](https://github.com/Andersen216/dsh-whale-girl-live2d) | DSH Web 界面 Live2D 鲸鱼娘桌宠 |
+| voice-model | [digitallife-dafeiyu-voice](https://huggingface.co/yxengram/digitallife-dafeiyu-voice) | 中文 MeloTTS FP32 ONNX 44.1kHz 离线音色 |
+| voice-model | [DaFeiYu_rvc_v2_40k](https://huggingface.co/YukiKaze1337/DaFeiYu_rvc_v2_40k) | 大肥鱼 RVC v2 40k f0 权重（按非商用处理） |
+| voice-ref | [dafeiyu-rvc-dataset](https://huggingface.co/datasets/YukiKaze1337/dafeiyu-rvc-dataset) | 非真人中文合成音 RVC 切片集（CC BY-NC 4.0） |
+| voice-ref | [dafeiyu-rvc-v2-40k (Space)](https://huggingface.co/spaces/YukiKaze1337/dafeiyu-rvc-v2-40k) | RVC 演示 Space 与中文例音 `dafeiyu_zh.wav` |
+| voice-ref | [da-fei-yu-girl-voice-ja](https://modelscope.cn/datasets/YinZilu/da-fei-yu-girl-voice-ja) | 81 条大肥鱼日语合成语音集（CC BY-NC 4.0） |
+| voice-model | [Fish Audio · 大肥鱼](https://fish.audio/m/0a4c4605149e4dcebc4288fbb9101180/) | 公开托管中文音色（仅在线调用） |
+| voice-model | [Fish Audio · 大肥鱼v2](https://fish.audio/m/7e65658155f24b47a6e1b1e971866e6e/) | 公开托管中文音色 v2（仅在线调用） |
+| voice-model | [dafeiyu-live (Qwen3-TTS 预设)](https://raw.githubusercontent.com/yushui2022/dafeiyu-live/HEAD/tts/server.py) | Qwen3-TTS `lively/soft/warm` 语气提示脚本 |
 
 [完整元数据](assets.json) · [返回图鉴](../../../README.md)
